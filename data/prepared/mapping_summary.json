@@ -1,0 +1,18 @@
+{
+  "source_station_groups": 1956,
+  "selected_dc_groups": 431,
+  "connectors": 1646,
+  "missing_power_assumptions": 0,
+  "missing_plug_assumptions": 0,
+  "inputs": {
+    "ev_stations_clean.csv": "8fa82d31b1008c9317356841da64bb98b22bbbc055c3793492da12f8de2e4709",
+    "chargers_cleaned.csv": "f2ecd5f4953537defaa32d942d8d0fb4dc5299fcdcaa9897a32555cab1b2f342",
+    "station_record_map.csv": "8486c70e2206fe489223e76f7cd51de031299d9bef3e0481470160875f99fcef",
+    "dc_augmented.csv": "db74b4e70f0c5b10003ceb26d1c324940a90de08b92861e5c8a242c0d6a31c95"
+  },
+  "caveats": [
+    "Station groups reuse A1 IDs; physical uniqueness was not independently verified.",
+    "Each simulated connector uses the maximum observed site power; heterogeneous equipment is simplified.",
+    "Urban/regional and fallback names are modelling choices, not verified source facts."
+  ]
+}

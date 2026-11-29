@@ -1,0 +1,7 @@
+{
+  "host": "127.0.0.1",
+  "port": 59840,
+  "topic": "comp5339/assignment2/acceptance/29a28d974bc54af180e80cfb0ffbbda6",
+  "qos": 1,
+  "timeout_seconds": 15
+}

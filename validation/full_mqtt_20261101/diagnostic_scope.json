@@ -1,0 +1,568 @@
+{
+  "status": "diagnostic_only_not_a_full_pass",
+  "publisher_acknowledged": 14560,
+  "stored_events": 14467,
+  "missing_from_acknowledged_prefix": 93,
+  "missing_events": [
+    {
+      "sequence": 7691,
+      "event_id": "e13f3631d7869ffaec54647077746e412b891f3640a5e22f52357e9eb9348e24",
+      "event_type": "meter",
+      "station_id": "st_6505426f668052e7f02ba541"
+    },
+    {
+      "sequence": 7692,
+      "event_id": "aecdeaabf3ead23af7f8d37402f3413ca7de7a6f84190e98adca7841cb6d56c1",
+      "event_type": "meter",
+      "station_id": "st_66f9608bee03ef8e11762b64"
+    },
+    {
+      "sequence": 7693,
+      "event_id": "77be2571d82f873513a3914a69d3ba40886559ca3b0b446f686964e6700da7a9",
+      "event_type": "session_start",
+      "station_id": "st_6a6c356033ef213b1b4b41f2"
+    },
+    {
+      "sequence": 7694,
+      "event_id": "c450f7e637a6c012a5f6bebfd8ff7b693cac1745320e5b3da1874920b813a380",
+      "event_type": "meter",
+      "station_id": "st_6a6c356033ef213b1b4b41f2"
+    },
+    {
+      "sequence": 7695,
+      "event_id": "f2259cfd210bcaaa011504e3413b5d04a189ea2007ac7fd0a9d048b740ac425b",
+      "event_type": "meter",
+      "station_id": "st_6d85e4c81241eda5b6d64c93"
+    },
+    {
+      "sequence": 7696,
+      "event_id": "82611e91eeaaf8e7115d73ca2336bacefdf1fdc8c8b6066d4e9296630cf38fa2",
+      "event_type": "meter",
+      "station_id": "st_74e05ee1b39a7fdf58dea9de"
+    },
+    {
+      "sequence": 7697,
+      "event_id": "cd64325a5f4ab96739a5620821477f463840d7f281123e2b20cac7e6812dc8f8",
+      "event_type": "meter",
+      "station_id": "st_75cf51f1ba0db1e71a3da53e"
+    },
+    {
+      "sequence": 7698,
+      "event_id": "9804a1101496ecc2454b0558a33689c5e8b3f602f300c100ccea5f11f11063dc",
+      "event_type": "meter",
+      "station_id": "st_787a5a41afccf2afc708c366"
+    },
+    {
+      "sequence": 7699,
+      "event_id": "d76f90227a4948d11e1c7cf505a596a1c7d8db2afece569f52cbe80898d9adc9",
+      "event_type": "meter",
+      "station_id": "st_7ace5f37a758759c76d5e65b"
+    },
+    {
+      "sequence": 7700,
+      "event_id": "89b913d3a63b3aa6d511d2b01568767bc92e90eaca5749774b8e3a060b8bbedf",
+      "event_type": "meter",
+      "station_id": "st_7c64bf7ad9f5f166d4d0236e"
+    },
+    {
+      "sequence": 7701,
+      "event_id": "93eb5e6782a366614d4679100b2870701f354ceddc78a82f5723e53872d7ff54",
+      "event_type": "meter",
+      "station_id": "st_92ed9af073cac4c01eac0eab"
+    },
+    {
+      "sequence": 7702,
+      "event_id": "5ba8c0d9023c5eaac9cf402629493861541c38ffd673c58c414a4dfdfd33f929",
+      "event_type": "meter",
+      "station_id": "st_93119659516894ccbdfeccc2"
+    },
+    {
+      "sequence": 7703,
+      "event_id": "fccb143f785d8c428c5ed66922bb6b09d1ec5867cc01b4a5585b49b2e9e43989",
+      "event_type": "meter",
+      "station_id": "st_996eb7ff7a59f4c4353ea91c"
+    },
+    {
+      "sequence": 7704,
+      "event_id": "937ba02b55e2df794d1df879178cf012b6817c75821d26269538f91ac3ca4360",
+      "event_type": "meter",
+      "station_id": "st_9cf657a3a273ba6cc8672d91"
+    },
+    {
+      "sequence": 7705,
+      "event_id": "0696372dfc36adc509886d91dd8686b3f4a9443b442b9993c36bd70da40b7b4d",
+      "event_type": "meter",
+      "station_id": "st_9f19ba43192b3f504d1da587"
+    },
+    {
+      "sequence": 7706,
+      "event_id": "26426f3bc3ebd5b58c034713306bf339cff58e9515d262a422f62cfd76242e9a",
+      "event_type": "meter",
+      "station_id": "st_a1064c8b09ca197bacf49861"
+    },
+    {
+      "sequence": 7707,
+      "event_id": "2cd27d2d1c9a067d54fcf7f136e819bd027d44fc245f8321dc8675d43ba8ad4c",
+      "event_type": "meter",
+      "station_id": "st_a722e9d7b66efb0a34d95dcf"
+    },
+    {
+      "sequence": 7708,
+      "event_id": "6795a9ba44a5c3476075d90ece836b148e874adfc65e7020d819e509f19bc737",
+      "event_type": "meter",
+      "station_id": "st_ae09edeb4e04c73f38267a1f"
+    },
+    {
+      "sequence": 7709,
+      "event_id": "f8fd1eb7ad407f66d6e6c575d424f3647c8c78c885c475bf43973c94cc41f404",
+      "event_type": "session_start",
+      "station_id": "st_b0beb9a2a0e677e1e548dfd9"
+    },
+    {
+      "sequence": 7710,
+      "event_id": "7056758e38593680b9ab0468b7d147ccc2684f088841d3f1d5569c835f06d7ea",
+      "event_type": "meter",
+      "station_id": "st_b18375e66c30b91e8ab18a3a"
+    },
+    {
+      "sequence": 7711,
+      "event_id": "cefbb0b278483c0bd1ae61ed078b0a27a7fa0efe77478b4e821bfffc34ecff0a",
+      "event_type": "meter",
+      "station_id": "st_b7addfaa083b3e7fd1717747"
+    },
+    {
+      "sequence": 7712,
+      "event_id": "4870e24a6cbf3b0038e503e4fa3ee24576a31f05a6db522af94ee902abccb446",
+      "event_type": "meter",
+      "station_id": "st_b8fa162a8f2507f81a0ec451"
+    },
+    {
+      "sequence": 7713,
+      "event_id": "33691eeb68b5005ced3defce6e5ea58368f1aeae293f06ba8d08bbe06848cdb5",
+      "event_type": "meter",
+      "station_id": "st_c1223580ff4a02cd9efff881"
+    },
+    {
+      "sequence": 7714,
+      "event_id": "57d3bdfe6b84ed12044d360fce1f2f662f424d5691c4548227a6826a8c90523b",
+      "event_type": "meter",
+      "station_id": "st_c25e840c3b657742e219b2c2"
+    },
+    {
+      "sequence": 7715,
+      "event_id": "799d7fc8f89d407d3e165442307b797ada4449c73016a806b891895423d4a199",
+      "event_type": "meter",
+      "station_id": "st_c5560c2d6c955c9a2ded3d2b"
+    },
+    {
+      "sequence": 7716,
+      "event_id": "83d73668e74dccd2056135e749f24de2a303a40c2120b99eccc53388ce3e65c9",
+      "event_type": "meter",
+      "station_id": "st_ce36941e3ab77d2c5f7bf2f6"
+    },
+    {
+      "sequence": 7717,
+      "event_id": "88d895b186cca57832a20a047f623ff0f0397adced8c161726b5f03829c156d3",
+      "event_type": "meter",
+      "station_id": "st_d2303457c61fa4cb941cb1a6"
+    },
+    {
+      "sequence": 7718,
+      "event_id": "949619458c317ce7f63e9110f172924517a7f3092c538bf4f9166ba75192410e",
+      "event_type": "meter",
+      "station_id": "st_d255723dbaffe508fa5cf2de"
+    },
+    {
+      "sequence": 7719,
+      "event_id": "57db79d6917c9a4477a98a5fbe2bd6926711659312ddb6d3e7585bf2baa43fad",
+      "event_type": "meter",
+      "station_id": "st_d3fbf5261853aaa98db98db6"
+    },
+    {
+      "sequence": 7720,
+      "event_id": "9daf88f8ec8f9b715567af92ace6dcaf175cd9696ad602d870dee22e1da27bf3",
+      "event_type": "session_start",
+      "station_id": "st_dc6371df8dd142659612acd7"
+    },
+    {
+      "sequence": 7721,
+      "event_id": "fd4b945eaa395e5bad12c93860bdb99e5460422eee3405b9808120931e653bc8",
+      "event_type": "meter",
+      "station_id": "st_dcdd490175001d8d50fe5fde"
+    },
+    {
+      "sequence": 7722,
+      "event_id": "6f9be42e40b299110e77bf54769438ea5ea1ea334cbe7813c579039516e0fb28",
+      "event_type": "meter",
+      "station_id": "st_e226577c27fba747fa25f1e0"
+    },
+    {
+      "sequence": 7723,
+      "event_id": "3357b53f0c471b704ce6b24ae0b5dd579a7333905224204f199669787650e9eb",
+      "event_type": "meter",
+      "station_id": "st_ec64a1b57e9de5c3d1fd2d68"
+    },
+    {
+      "sequence": 7724,
+      "event_id": "6cc5d7069f554403e82da8c26e60e5c968ad0cab681bb15903cf57f3bb97f3ea",
+      "event_type": "meter",
+      "station_id": "st_efbf550a397309bb264b1e74"
+    },
+    {
+      "sequence": 7725,
+      "event_id": "2be3766f04c1f0e99a21525ef7156be2da6150c32c183deadccb5ec386b6e5d4",
+      "event_type": "meter",
+      "station_id": "st_f226cd7f22e137773f7ffcd0"
+    },
+    {
+      "sequence": 7726,
+      "event_id": "2f03cec80e51fb0cbe2413ed8ecf0fe6b66c4e486fb7331f20fc951cec07f81f",
+      "event_type": "meter",
+      "station_id": "st_fbecef8d4dfffeaa28c93639"
+    },
+    {
+      "sequence": 7727,
+      "event_id": "2038ea33e3170d259ff89a6fa0804adb92564aa964497445989d75d72064f545",
+      "event_type": "session_end",
+      "station_id": "st_30e7d007b80d1ca60ac9c0b4"
+    },
+    {
+      "sequence": 7728,
+      "event_id": "8c8f9883db6762e1057f8145a87216d84ac012bff1683a112dcafca13a76a615",
+      "event_type": "session_end",
+      "station_id": "st_fdf51e090108b6a96fbfb4a5"
+    },
+    {
+      "sequence": 7729,
+      "event_id": "dcfa611f835b8422aac5d28adff649716108b9d41267b2f23a34b20cb34862ee",
+      "event_type": "meter",
+      "station_id": "st_002ce97bb922651c5fca0d52"
+    },
+    {
+      "sequence": 7730,
+      "event_id": "2f603674eafda106cfea02be94b083226cf171929521f0937516586b70de17f6",
+      "event_type": "session_start",
+      "station_id": "st_18fbe762019c174cc52f2bae"
+    },
+    {
+      "sequence": 7731,
+      "event_id": "00d7f182ff4ee0893a572ace7200d0928a54bb5645cbb3714661f24cbe265a1a",
+      "event_type": "meter",
+      "station_id": "st_24f8761769eb2e9b3ddf40e2"
+    },
+    {
+      "sequence": 9005,
+      "event_id": "a2596e2206ea60dae2008acc8eaaa22f3f94aed38fa371e96b8abc0ab4279293",
+      "event_type": "meter",
+      "station_id": "st_39d6af2c2b9d607d75592c67"
+    },
+    {
+      "sequence": 9006,
+      "event_id": "73dc7e197ce3e28012da7a540d37f02fbab675a61bc476a956f67554a2c7aa6f",
+      "event_type": "meter",
+      "station_id": "st_3be5054cec8f41a915cdde2a"
+    },
+    {
+      "sequence": 9007,
+      "event_id": "b8c989736627a349ee412e41c0778a0fc028194077228f7dadac3fcdc1a0df51",
+      "event_type": "session_start",
+      "station_id": "st_3cc018f7b35b01bf257ec5df"
+    },
+    {
+      "sequence": 9008,
+      "event_id": "1ab06b5cbb6937a4b20ba0b57c66f51f2d00dcaf41548f6343b6d19f4ca7a631",
+      "event_type": "meter",
+      "station_id": "st_476649ed20a761ad2e60c6eb"
+    },
+    {
+      "sequence": 9009,
+      "event_id": "6d5271e246a02a0215ae3ffa4fa60f83d24bd93278ddaeec1206ec2eec3978ac",
+      "event_type": "meter",
+      "station_id": "st_4d7a3249299a1c85e983358c"
+    },
+    {
+      "sequence": 9010,
+      "event_id": "f003179abf6772915c7106e75cf671bba08950c91e3ac4197f6db5f36050ae08",
+      "event_type": "meter",
+      "station_id": "st_5c2789011b22f039d32a7e3a"
+    },
+    {
+      "sequence": 9011,
+      "event_id": "97cb19d04e08fd9d9b5f3d464d531a185259e37717c1e560c73eba1a3844e45a",
+      "event_type": "meter",
+      "station_id": "st_68eef92bc4e07bdd1333e6fd"
+    },
+    {
+      "sequence": 9012,
+      "event_id": "ed84db7a5413fceb1241f7ac24bb0539692c49dc2f63553a7a7f3d7c33ecfdd1",
+      "event_type": "meter",
+      "station_id": "st_6a6c356033ef213b1b4b41f2"
+    },
+    {
+      "sequence": 9013,
+      "event_id": "e9aee1e8bd2302c84ccf30bbf5f75d37aba0106b00e67478cadfa14751ae3ef2",
+      "event_type": "meter",
+      "station_id": "st_6a8d8f10a99e8d5b1921bb2a"
+    },
+    {
+      "sequence": 9014,
+      "event_id": "891c294fd5aab576d5590634ff519abc17e2988a678e00c5eaff33a1219bff1d",
+      "event_type": "meter",
+      "station_id": "st_6d85e4c81241eda5b6d64c93"
+    },
+    {
+      "sequence": 9015,
+      "event_id": "868984d07f14db2cf3b095c6e582c07da53633656115164f3bcc2df4bb0e83cb",
+      "event_type": "meter",
+      "station_id": "st_784d3f23e307a1cdbb7dbb64"
+    },
+    {
+      "sequence": 9016,
+      "event_id": "8a137df6b36ea5e1a96634227fc996fd81d14e5d3346673bdf8d5ef0070e9b15",
+      "event_type": "meter",
+      "station_id": "st_790d423d25175d0d77e77857"
+    },
+    {
+      "sequence": 9017,
+      "event_id": "a587eaad921bcaa2a3900f49251915fdea81796aba816976329428aecf15ce92",
+      "event_type": "meter",
+      "station_id": "st_7a9272fc706f116463e20b6a"
+    },
+    {
+      "sequence": 9018,
+      "event_id": "df4be2a939d903e886ca1f05f1059c66b6ee582ccc33a030c8c85a86ae349e97",
+      "event_type": "session_start",
+      "station_id": "st_7bf36b4105463063767d62a6"
+    },
+    {
+      "sequence": 9019,
+      "event_id": "8dd7a7541e7618a1300390192a1ff247e32c956101bd456e01a24b182d002e07",
+      "event_type": "meter",
+      "station_id": "st_7db92a71384a22e98cee1676"
+    },
+    {
+      "sequence": 9020,
+      "event_id": "78492f8f0dfee5fbd63cc7b390869855dc9b1b5db8e0961199c9070833383d36",
+      "event_type": "meter",
+      "station_id": "st_8714d31404c5b15544da2cbc"
+    },
+    {
+      "sequence": 9021,
+      "event_id": "7fd66edf9f8a9ba8edbecf71e08b93339873d1be7a79ab9f463b79f3d0b63f8a",
+      "event_type": "meter",
+      "station_id": "st_8bea2dc0deba9d7b4b1d580e"
+    },
+    {
+      "sequence": 9022,
+      "event_id": "1262b0b153a849bec920bff9f5307e3875d94a29c6d11259b40a5a3e3e7f219b",
+      "event_type": "meter",
+      "station_id": "st_92ed9af073cac4c01eac0eab"
+    },
+    {
+      "sequence": 9023,
+      "event_id": "43f9531014c2eedfe90aa9e6fb2a5af55b417232fc0826963bea5bbd137e3b1d",
+      "event_type": "meter",
+      "station_id": "st_996eb7ff7a59f4c4353ea91c"
+    },
+    {
+      "sequence": 9024,
+      "event_id": "2e1b0a5933dafbfd47ba7c2471338e0376720d8c1ae3b63846453d6c39e7ff49",
+      "event_type": "meter",
+      "station_id": "st_9a9d729aab84dabeda7d2334"
+    },
+    {
+      "sequence": 9025,
+      "event_id": "4341191b28b7d2fcd1cff41a6328afa8d11ffce1a7630afaf380eabdf92064ec",
+      "event_type": "meter",
+      "station_id": "st_a9d6e1380b75cac76cb4ca08"
+    },
+    {
+      "sequence": 9026,
+      "event_id": "029e5906261a3c80ce68b81252bcf16b5669c7c0e921a403be60b3cdcf72b342",
+      "event_type": "meter",
+      "station_id": "st_bcf2c13b5c9f776bb1b3b8a5"
+    },
+    {
+      "sequence": 9027,
+      "event_id": "d71aa2783cf565f760eeb4edd64d270673708d10973ad68481cd83a7a1451e6e",
+      "event_type": "meter",
+      "station_id": "st_c1223580ff4a02cd9efff881"
+    },
+    {
+      "sequence": 9028,
+      "event_id": "a9587b97ad0aeaddde836c5dfc049c53c1c85ac2ecab4b81a3d5f87c054d4eed",
+      "event_type": "meter",
+      "station_id": "st_c1223580ff4a02cd9efff881"
+    },
+    {
+      "sequence": 9029,
+      "event_id": "b5e89cb4176524752cbbeaedcc898ad35c1070099bd20196265272ea62e0103f",
+      "event_type": "meter",
+      "station_id": "st_c3460fcba7a8ce0e91f7690d"
+    },
+    {
+      "sequence": 9030,
+      "event_id": "3f5e1e4ff0e57d602c9e5434edf47158b6e7f2f4d38ff3b2099d0e6ee537c8a5",
+      "event_type": "meter",
+      "station_id": "st_c7a2b9414442d78763d84565"
+    },
+    {
+      "sequence": 9031,
+      "event_id": "51769892927dfcc8018ad00a41dae9491244d7c4c21f8a6d4e646ce36147a5b9",
+      "event_type": "meter",
+      "station_id": "st_dad1a19138db42c85e8d0ae7"
+    },
+    {
+      "sequence": 9032,
+      "event_id": "12ea5f6384ca64d924ae15ff09deb53217b7df79106f245b924700a8af137542",
+      "event_type": "meter",
+      "station_id": "st_dd90f2ac860a2b6d9682eed9"
+    },
+    {
+      "sequence": 9033,
+      "event_id": "46b7f50e502beaee19a665730b2090070302bdc2ddff93096fd81367a32a7223",
+      "event_type": "meter",
+      "station_id": "st_dddb7c078cc9a15eab8d41a2"
+    },
+    {
+      "sequence": 9034,
+      "event_id": "ea6a6a5ba016f83a741ed5a749a290ff0f0ffd2e15231c20e7f11a51b85137b3",
+      "event_type": "meter",
+      "station_id": "st_deae5478108c90d0ea093865"
+    },
+    {
+      "sequence": 9035,
+      "event_id": "6a80833da12d6668474bbbf59fb786b34b597a1de5ec072589d06c1e53483072",
+      "event_type": "meter",
+      "station_id": "st_e3945e4d8f0e71e5e0083bd8"
+    },
+    {
+      "sequence": 9036,
+      "event_id": "94c9a1da6592cea9093189b01ea76abd7eb829f38554f17eea4cddcdd1eb8e61",
+      "event_type": "meter",
+      "station_id": "st_ea2f35953b16f1d49e7a6fa7"
+    },
+    {
+      "sequence": 9037,
+      "event_id": "c83dc495b4930d162511e100420782de663e09afde4a773436e4e4486532e040",
+      "event_type": "meter",
+      "station_id": "st_f7d4fd7fb870a550b7a468fd"
+    },
+    {
+      "sequence": 9038,
+      "event_id": "836b2b1f7201aa888abb2df688ca81b6503779875efb85ef667588043ac61f1d",
+      "event_type": "meter",
+      "station_id": "st_fbecef8d4dfffeaa28c93639"
+    },
+    {
+      "sequence": 9039,
+      "event_id": "2b26d78e51874bb323e0c00a19947d533190a400720102a60dc919d4c893a344",
+      "event_type": "session_end",
+      "station_id": "st_4811f5140b0094fd32567008"
+    },
+    {
+      "sequence": 9040,
+      "event_id": "2223743e56b6b4fd83242033d9652fbbd77f1bc85c20e635ee546293f269dbfc",
+      "event_type": "session_end",
+      "station_id": "st_a8d58213484af80dbde05df4"
+    },
+    {
+      "sequence": 9041,
+      "event_id": "94ba7690043d282289ef977a8058d7efabb6bd66d2342d3b8b7d21da9153408a",
+      "event_type": "session_end",
+      "station_id": "st_69982179e13ecffb5140bdbe"
+    },
+    {
+      "sequence": 9042,
+      "event_id": "51b9410ce117d9826d5c4635e967fb28c47d3ba6436c312567127e653625deb2",
+      "event_type": "session_end",
+      "station_id": "st_9765699f10d34cdbcef96629"
+    },
+    {
+      "sequence": 9043,
+      "event_id": "aba725adca0517912a21d49994a3c6d4195ca0ba66541ae1210063f1e6df0014",
+      "event_type": "meter",
+      "station_id": "st_002ce97bb922651c5fca0d52"
+    },
+    {
+      "sequence": 9044,
+      "event_id": "280c8409a480347943343021e2123810c5add75c0a6fcab18e677ede0a239f1f",
+      "event_type": "meter",
+      "station_id": "st_060723e6ae3c489d6382953f"
+    },
+    {
+      "sequence": 9045,
+      "event_id": "03402c4d53a4730ac85611089a010a7d8702fe376dd97eb03f84e89b479e8378",
+      "event_type": "meter",
+      "station_id": "st_113d5036aaa17ca274b132d0"
+    },
+    {
+      "sequence": 9046,
+      "event_id": "da22db18cca5e8d437b6d7c6ca19b8b92e9cdf56efcdcd66aa5d5325a6947c32",
+      "event_type": "meter",
+      "station_id": "st_1b67af5274a22af78d8bcb6a"
+    },
+    {
+      "sequence": 9047,
+      "event_id": "2f54d5958eef18bf72012c43d6a59b6335da9275c34b7128ead375a174c7c4c5",
+      "event_type": "meter",
+      "station_id": "st_1dcf4bf05c03f0bf7a34684c"
+    },
+    {
+      "sequence": 10877,
+      "event_id": "3a00b1d3ec0906a808b1a23510dea8e39256940a87dffa74c553062863a19266",
+      "event_type": "meter",
+      "station_id": "st_8fc47a7a4b8aa61d7eb4bf19"
+    },
+    {
+      "sequence": 10878,
+      "event_id": "cc7bcf569b1e302fb8666b2a15bff1e2f057a549b2b17e0ff9bf05d05b631f1c",
+      "event_type": "meter",
+      "station_id": "st_8fc47a7a4b8aa61d7eb4bf19"
+    },
+    {
+      "sequence": 10879,
+      "event_id": "666f05d2221296fc01a8b16179ad39a721b02f908fd20b56b06955fcdba2b437",
+      "event_type": "meter",
+      "station_id": "st_92e4ec3cdfbb7b6edd864b57"
+    },
+    {
+      "sequence": 10880,
+      "event_id": "b15dab334c42bbac3f7085fe0208b31f0b2880f2ea1088544289dbcbba402574",
+      "event_type": "meter",
+      "station_id": "st_963acf8432fe422b7820d8f6"
+    },
+    {
+      "sequence": 10881,
+      "event_id": "26cb48b26b540898ecbac5c9fc975dc151941c33b1e95a70d5b250d0a43e88c5",
+      "event_type": "session_start",
+      "station_id": "st_963acf8432fe422b7820d8f6"
+    },
+    {
+      "sequence": 13159,
+      "event_id": "89a16ae317072aecde150348b6544c4539faee96aabacc4e8a5825c06a2395f1",
+      "event_type": "meter",
+      "station_id": "st_3cc018f7b35b01bf257ec5df"
+    },
+    {
+      "sequence": 13160,
+      "event_id": "41e55eb037df9b37be9ec087a6780695034e61342c24716d6f8d65c7327154ae",
+      "event_type": "session_start",
+      "station_id": "st_523e9d38ebedc5c83edd3c84"
+    },
+    {
+      "sequence": 13161,
+      "event_id": "347c6bee509a12cd64176386da46ea15627bf37bb80352d607bbe6482c623e6a",
+      "event_type": "meter",
+      "station_id": "st_542106ec5b2768fc820da0df"
+    },
+    {
+      "sequence": 13162,
+      "event_id": "4acaa178a6a9777583222ddbb705ecd9c2033d2624822e21601fb14ea3e5ef72",
+      "event_type": "meter",
+      "station_id": "st_6140c3f5c20235ba5323972b"
+    }
+  ],
+  "reason": "Four dashboard development reloads while A publisher continued; local broker did not recover every offline delivery. Do not use this run as full-stream completeness evidence. Final acceptance uses a separate new database and uninterrupted subscriber.",
+  "final_run": "validation/full_stream_final_20261101"
+}

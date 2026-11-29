@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "transport": "real local MQTT: A publisher -> actual B SubscriberRuntime -> C EventStore -> D Dash HTTP callbacks",
+  "database": "database\\presentation_live_fixed.duckdb",
+  "published_events": 153,
+  "station_count": 16,
+  "session_count": 17,
+  "max_simultaneous_same_station": 2,
+  "completed_curves_checked": 17,
+  "metrics": {
+    "stored_events": 153,
+    "active_sessions": 0,
+    "completed_sessions": 17,
+    "total_energy_kwh": 452.82,
+    "total_cost_aud": 302.76
+  },
+  "checks": {
+    "a1_stations": 1956,
+    "mapped_stations": 431,
+    "unmatched_stations": 0,
+    "unmatched_events": 0,
+    "accepted_receipts": 153,
+    "duplicate_receipts": 0,
+    "rejected_receipts": 0,
+    "sessions_missing_start": 0,
+    "conflicting_active_connectors": 0
+  },
+  "payloads_equal": true,
+  "health": {
+    "connected": true,
+    "failed": false,
+    "error": null,
+    "revision": 153,
+    "deliveries": {
+      "accepted": 153,
+      "deliveries": 153
+    },
+    "last_result": {
+      "event_id": "bc20b99bedf0376dc52d530959b2fad1fdaa14f0e6f6a37b2d7f0953bbbcfff8",
+      "status": "accepted",
+      "error": null
+    }
+  },
+  "publisher": {
+    "status": "passed",
+    "published_acknowledged": 153,
+    "event_file_sha256": "31c85c05cff0b58d99a0846aae35ff0e129dbe361fceee7ab20c5d3fe9ae37a0",
+    "broker": "127.0.0.1",
+    "port": 55068,
+    "topic": "comp5339/assignment2/acceptance/68e62ae4990847a3bb50c271fff90b12",
+    "qos": 1,
+    "retain": false,
+    "interval_seconds": 0.8,
+    "started_at_utc": "2026-10-20T12:29:35.360983+00:00",
+    "minimum_send_gap_seconds": 0.8000607000431046,
+    "all_events_acknowledged": true,
+    "finished_at_utc": "2026-10-20T12:31:37.045779+00:00"
+  },
+  "dashboard_http_tested": true,
+  "browser_visual_tested": false,
+  "full_stream_replayed": false
+}

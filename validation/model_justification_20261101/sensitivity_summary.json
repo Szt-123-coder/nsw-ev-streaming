@@ -1,0 +1,34 @@
+{
+  "broader_urban": {
+    "changed_stations": 38,
+    "session_count": 5193,
+    "change_from_baseline_sessions": 55,
+    "change_from_baseline_pct": 1.0704554301284475,
+    "total_energy_kwh": 131140.25,
+    "mean_minutes": 30.192759483920664,
+    "mean_price": 0.6649187935034803,
+    "generated_hashes": {
+      "prices_hourly.csv": "337c0d91cf3bc14975eb33ea0deb7f566e8a3baf493f661af50a25b5f7368d84",
+      "session_metering.csv": "2d8599def2564d20fbb0929c183be559d3c434bbdb2a9cf12b6f5612097d9dca",
+      "sessions.csv": "adddfe7c4adee0adf90b9705d08e8fe0a472a75ff65d8ee3bcc648c6e21dcba5",
+      "stations.csv": "31bed4e65044cef9dcdfc1140c9a92719870472f9fd6fa4c83966b59065c9d3b"
+    },
+    "same_generator_sha256": "5db5579ff135b8d137dde2b44d630747e8be2351b3560614a6444f88c6a39167"
+  },
+  "minimum_site_rating": {
+    "changed_stations": 5,
+    "session_count": 5138,
+    "change_from_baseline_sessions": 0,
+    "change_from_baseline_pct": 0.0,
+    "total_energy_kwh": 129667.35,
+    "mean_minutes": 30.202218762164268,
+    "mean_price": 0.6649187935034803,
+    "generated_hashes": {
+      "prices_hourly.csv": "337c0d91cf3bc14975eb33ea0deb7f566e8a3baf493f661af50a25b5f7368d84",
+      "session_metering.csv": "f0f88ed113f9b607215892ba8c4330256c1e2adbd779062ad53150fff5218ba6",
+      "sessions.csv": "0033c9d82d753833af94eee0947cc34e824a4f52a776b42a9a779562e31c8d9c",
+      "stations.csv": "4b8011edd15981d8fb01bad8a43c8a226b0d6710fee8697a569d244617a0f5bf"
+    },
+    "same_generator_sha256": "5db5579ff135b8d137dde2b44d630747e8be2351b3560614a6444f88c6a39167"
+  }
+}

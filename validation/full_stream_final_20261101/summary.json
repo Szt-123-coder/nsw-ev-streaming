@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "full_stream_replayed": true,
+  "transport": "Actual A publisher -> real local MQTT broker -> B SubscriberRuntime -> C EventStore -> D dashboard",
+  "offline_import_into_destination": false,
+  "subscriber_restarts_during_final_run": 0,
+  "published_events": 45311,
+  "stored_events": 45311,
+  "station_count": 431,
+  "completed_sessions": 5138,
+  "event_counts": {
+    "session_end": 5138,
+    "price_update": 6034,
+    "meter": 29001,
+    "session_start": 5138
+  },
+  "receipts": {
+    "accepted": 45311
+  },
+  "full_payloads_equal": true,
+  "all_session_totals_equal": true,
+  "published_and_first_accepted_order_match_source": true,
+  "minimum_send_gap_seconds": 0.10032945801503956,
+  "first_to_last_send_seconds": 4716.276555917109,
+  "started_at_utc": "2026-11-01T06:23:44.346795+00:00",
+  "finished_at_utc": "2026-11-01T07:42:20.733536+00:00",
+  "metrics": {
+    "stored_events": 45311,
+    "active_sessions": 0,
+    "completed_sessions": 5138,
+    "total_energy_kwh": "129668.430000",
+    "total_cost_aud": "88797.800000"
+  },
+  "a1_tables_preserved": [
+    {
+      "table": "core.charger_characteristic",
+      "rows": 431,
+      "row_hash_xor": "3378213509510172700"
+    },
+    {
+      "table": "core.charger_record",
+      "rows": 1958,
+      "row_hash_xor": "3148799802328132489"
+    },
+    {
+      "table": "core.charging_location",
+      "rows": 1956,
+      "row_hash_xor": "7007518149184052742"
+    },
+    {
+      "table": "core.geographic_region",
+      "rows": 28,
+      "row_hash_xor": "12178337994724552983"
+    },
+    {
+      "table": "core.operator",
+      "rows": 49,
+      "row_hash_xor": "11917338296641423506"
+    },
+    {
+      "table": "core.station_source_lineage",
+      "rows": 1958,
+      "row_hash_xor": "13635857981026453413"
+    },
+    {
+      "table": "qa.validation_result",
+      "rows": 26,
+      "row_hash_xor": "4803462861738362057"
+    },
+    {
+      "table": "staging.task2_charger_record_source",
+      "rows": 1958,
+      "row_hash_xor": "3148799802328132489"
+    },
+    {
+      "table": "staging.task2_sa4_region_source",
+      "rows": 28,
+      "row_hash_xor": "6451523611510307206"
+    },
+    {
+      "table": "staging.task2_station_record_map",
+      "rows": 1958,
+      "row_hash_xor": "1778628299164769470"
+    },
+    {
+      "table": "staging.task2_station_source",
+      "rows": 1956,
+      "row_hash_xor": "11380027746515601035"
+    },
+    {
+      "table": "staging.task3_augmentation_typed",
+      "rows": 431,
+      "row_hash_xor": "5819016572851651610"
+    }
+  ],
+  "event_stream_sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+  "database_sha256": "ec05456d653c33a3bacfd4c7c600981cf909967caead03fa1b3347b0e5490ac4",
+  "dashboard_app_sha256": "d920b6dc3f5f514ebb9ef1bb24b79600d65ca23a43dde7418639e10f270df8a3",
+  "verification_scope": "One ready-subscriber loopback run; not durable offline queuing or a universal failure-recovery guarantee."
+}

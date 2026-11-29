@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "published_acknowledged": 459,
+  "resumed_from": 0,
+  "reconnects": 0,
+  "event_file_sha256": "887f44aa8426c30454245d58e36afbdae42a75e3d909eb0759ed3f17e1d825c0",
+  "broker": "127.0.0.1",
+  "port": 59840,
+  "topic": "comp5339/assignment2/acceptance/29a28d974bc54af180e80cfb0ffbbda6",
+  "tls": false,
+  "qos": 1,
+  "retain": false,
+  "interval_seconds": 0.11,
+  "started_at_utc": "2026-11-01T06:17:43.741873+00:00",
+  "all_events_acknowledged": true,
+  "minimum_send_gap_seconds": 0.11042720801196992,
+  "finished_at_utc": "2026-11-01T06:18:35.856009+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "identity": {
+    "event_file_sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+    "broker": "127.0.0.1",
+    "port": 18884,
+    "topic": "comp5339/assignment2/final-full-stream-20261101/events/v1",
+    "tls": false,
+    "qos": 1
+  },
+  "next_index": 45311,
+  "last_event_id": "ea43affae589239c5c763b6a221fbd582d948c3e44d615658b5b7eca9f8605bc",
+  "client_id": "publisher-7300a5044658458e"
+}

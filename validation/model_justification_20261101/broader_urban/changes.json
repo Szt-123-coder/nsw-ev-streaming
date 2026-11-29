@@ -1,0 +1,230 @@
+[
+  {
+    "station_id": "st_0aa96b4862296740cb33be42",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_0d0073d5e408a52696bbfa01",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_0f164d429707b3a3daa83967",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_12f225831fd4b0ba73f8d357",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_1828fdfa84015b99740d291a",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_18b0e220f813ea3f9908fec7",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_1d02caafd485464ce42fe8c2",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_321f7a1076fc92fe768b4c19",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_32fdf48ec4eb965e5025d64d",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_35ce80c033bcbac786302ed1",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_3922b8effd85d07b667bbd47",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_3c5cb55afd42283e47f8fbb7",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_49a0e90e5821dd8447dd7895",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_4d7a3249299a1c85e983358c",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_50ee8fe76f48e1022b2812aa",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_523e9d38ebedc5c83edd3c84",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_5c0e516b735b8aa7b55dfd19",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_5fc676c5d8974ef9ab23dcd2",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_6a8d8f10a99e8d5b1921bb2a",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_7c64bf7ad9f5f166d4d0236e",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_86947e43095881b04051c53b",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_8a360610dbfa83d3317c1c4d",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_90c0d963b9d5d425daa605f8",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_91b750cb6fa284ff6900e41b",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_92ed9af073cac4c01eac0eab",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_a9bc166c708a8627b199ff5b",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_b70af455c13a26b20e74c9c0",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_b9a0c7fb05ffcc93392858a7",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_bc6dcbbb633a5a5e0dd16ab7",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_c4bf087e6271226be2e48d8a",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_c6943bad1280e6b67a37a327",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_cb46024ffa80efb04072d548",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_cc997c5e88cc94508df89da2",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_d8a10ab34bfc0b119ae32721",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_db1659ef99f67f3f3edac138",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_deae5478108c90d0ea093865",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  },
+  {
+    "station_id": "st_f7d4fd7fb870a550b7a468fd",
+    "field": "site_type",
+    "old": "regional",
+    "new": "urban"
+  }
+]

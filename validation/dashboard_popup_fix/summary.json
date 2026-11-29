@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "Actual in-app browser; real Dash app and DuckDB EventStore, direct fixture ingestion (not a new MQTT replay)",
+  "before": {
+    "visible_stations": 1,
+    "popup_curve_points": 1
+  },
+  "after_new_station": {
+    "visible_stations": 2,
+    "popup_remained_open": true,
+    "same_station": "st_3be5054cec8f41a915cdde2a",
+    "popup_curve_points": 2
+  },
+  "after_completion": {
+    "popup_remained_open": true,
+    "popup_curve_points": 4,
+    "selected_session_state": "Completed"
+  },
+  "implementation": "Independent preallocated per-station LayerGroups; only new station slot children are sent; existing slots return no_update",
+  "screenshot": "validation/dashboard_popup_fix/popup_after_new_station.png"
+}

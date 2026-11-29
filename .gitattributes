@@ -1,0 +1,4 @@
+# Preserve the instructor script and canonical text fixture bytes across checkouts.
+vendor/dataset_generator/generate_dataset.py text eol=lf
+data/events/demo_events.jsonl text eol=lf
+data/events/message_examples.json text eol=lf

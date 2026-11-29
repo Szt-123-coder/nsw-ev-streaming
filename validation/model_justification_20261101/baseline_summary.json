@@ -1,0 +1,29 @@
+{
+  "stations_by_type": {
+    "urban": 243,
+    "regional": 188
+  },
+  "connectors_by_type": {
+    "urban": 794,
+    "regional": 852
+  },
+  "heterogeneous_power_sites": 2,
+  "multiple_dc_source_records": 2,
+  "prices": {
+    "min": 0.39,
+    "mean": 0.6649187935034803,
+    "max": 0.91
+  },
+  "session_summaries": {
+    "urban": {
+      "count": 2926,
+      "mean_minutes": 32.32946001367054,
+      "mean_kwh": 25.188533834586465
+    },
+    "regional": {
+      "count": 2212,
+      "mean_minutes": 27.388336347197107,
+      "mean_kwh": 25.301437613019893
+    }
+  }
+}

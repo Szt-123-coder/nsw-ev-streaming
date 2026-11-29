@@ -1,0 +1,9 @@
+{
+  "host": "127.0.0.1",
+  "port": 1883,
+  "topic": "comp5339/assignment2/team-local/events/v1",
+  "qos": 1,
+  "tls": false,
+  "timeout_seconds": 10,
+  "reconnect_timeout_seconds": 60
+}

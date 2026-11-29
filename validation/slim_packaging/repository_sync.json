@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "profile": "SLIM_DATABASE_PROFILE.md",
+  "tracked_database_bytes_before": 508029219,
+  "tracked_database_bytes_after": 70966074,
+  "retained_databases": [
+    "data/source_assets/task4.duckdb.gz",
+    "database/assignment2.duckdb",
+    "database/live_acceptance.duckdb",
+    "database/presentation_live_fixed.duckdb"
+  ],
+  "backups": [
+    "local_backups/before_slim_20261101",
+    "local_backups/historical_demo_databases_20261101",
+    "local_backups/historical_validation_20261101"
+  ],
+  "backups_tracked_by_git": false,
+  "repository_test_count": 67,
+  "repository_tests": "passed",
+  "test_log": "validation/slim_packaging/repository_tests.txt",
+  "restore_inputs": "already_identical and hash verified",
+  "event_validation_count": 45311,
+  "storage_validation": "passed",
+  "runtime_source_code_changed": false
+}

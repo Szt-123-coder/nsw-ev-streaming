@@ -1,0 +1,7 @@
+{
+  "reason": "Load independent popup after browser continuity regression was isolated; full publisher and broker uninterrupted. Same database and persistent subscriber ID.",
+  "utc": "2026-11-01T06:16:52.303754+00:00",
+  "committed_events_before_restart": 10792,
+  "publisher_checkpoint_at_restart": 10879,
+  "dashboard_app_sha256": "5b017d45e83a3a0687e670c5ac9d9b84ddd50768700712b1c8d8bc2eccdf95b3"
+}

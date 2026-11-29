@@ -1,0 +1,8 @@
+{
+  "reason": "Deploy the independently tested dashboard-only refresh fix during the real full-stream replay; publisher and broker continued running. Persistent subscriber client ID and same database reused.",
+  "utc": "2026-11-01T06:11:24.800647+00:00",
+  "committed_events_before_restart": 7690,
+  "subscriber_client_id": "comp5339-full-verification-20261101",
+  "publisher_checkpoint_at_restart": 7729,
+  "dashboard_app_sha256": "10f7a4180c96b9676f00f2d95a1b8ef82518d02d21ca734d67c6df8a593d45a2"
+}

@@ -1,0 +1,8 @@
+{
+  "source": "data/events/events.jsonl.gz",
+  "source_sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+  "selection": "First actual price for all 431 stations plus the three original complete acceptance sessions and their selected price changes; no payloads or event IDs changed; sequences renumbered",
+  "events": 459,
+  "station_count": 431,
+  "event_file_sha256": "887f44aa8426c30454245d58e36afbdae42a75e3d909eb0759ed3f17e1d825c0"
+}

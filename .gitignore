@@ -1,0 +1,36 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+data/generated/aemo_cache/
+*.duckdb.wal
+deliverables/*.zip
+.DS_Store
+Thumbs.db
+
+# A1 snapshot is distributed via data/source_assets/task4.duckdb.gz.
+# C's A2 event database remains a separate deliverable.
+/data/assignment1/task4.duckdb
+
+# D local server output, caches, and isolated inspection files.
+/.dashboard_runtime/
+/_to_delete/
+/tmp/
+/local_backups/
+
+# Keep only formal database deliverables under version control.
+/database/*.duckdb
+!/database/assignment2.duckdb
+!/database/presentation_live_fixed.duckdb
+!/database/live_acceptance.duckdb
+/validation/**/*.duckdb
+/validation/**/server.pid
+/validation/**/stage.txt

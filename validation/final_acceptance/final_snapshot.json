@@ -1,0 +1,68 @@
+{
+  "health": {
+    "connected": true,
+    "failed": false,
+    "error": null,
+    "revision": 30,
+    "deliveries": {
+      "accepted": 30,
+      "deliveries": 30
+    },
+    "last_result": {
+      "event_id": "59da0dfdfe1700afd9a36912fd878f2777c2d65734da54b1144c283f4b1ed593",
+      "status": "accepted",
+      "error": null
+    }
+  },
+  "metrics": {
+    "stored_events": 30,
+    "active_sessions": 0,
+    "completed_sessions": 3,
+    "total_energy_kwh": 109.29,
+    "total_cost_aud": 75.41
+  },
+  "stations": [
+    {
+      "station_id": "st_3be5054cec8f41a915cdde2a",
+      "name": null,
+      "address": "179-183 Hume St, Goulburn NSW 2580",
+      "operator": "Tesla",
+      "plug_types": null,
+      "latitude": -34.7720602,
+      "longitude": 149.6923766,
+      "charger_type": "DC",
+      "sa4_code": "101",
+      "sa4_name": "Capital Region",
+      "connectors": 20,
+      "max_kw": 175.0,
+      "site_type": "regional",
+      "price_per_kwh": 0.68,
+      "price_time": "2026-09-13T20:00:00+00:00",
+      "active_sessions": 0,
+      "completed_sessions": 2,
+      "total_energy_kwh": 63.71
+    },
+    {
+      "station_id": "st_8714d31404c5b15544da2cbc",
+      "name": null,
+      "address": "197-215 Condamine St Balgowlah NSW 2093 Australia",
+      "operator": "Tesla Motors",
+      "plug_types": null,
+      "latitude": -33.7929122,
+      "longitude": 151.2645298,
+      "charger_type": "DC",
+      "sa4_code": "122",
+      "sa4_name": "Sydney - Northern Beaches",
+      "connectors": 6,
+      "max_kw": 350.0,
+      "site_type": "urban",
+      "price_per_kwh": 0.68,
+      "price_time": "2026-09-13T20:00:00+00:00",
+      "active_sessions": 0,
+      "completed_sessions": 1,
+      "total_energy_kwh": 45.58
+    }
+  ],
+  "active_sessions": [],
+  "curves": {}
+}

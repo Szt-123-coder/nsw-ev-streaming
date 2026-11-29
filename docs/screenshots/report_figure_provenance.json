@@ -1,0 +1,28 @@
+{
+  "scope": "Crops of recorded real 153-event MQTT presentation screenshots. No UI values or chart points were generated or changed.",
+  "items": [
+    {
+      "source": "docs/screenshots/presentation-popup-live-curve.png",
+      "source_sha256": "9b6503336fe56f56919253f8ef60bd2c9e2041669fff0b9576629501f870c5ed",
+      "crop_box_pixels": [
+        40,
+        550,
+        1845,
+        1640
+      ],
+      "output": "docs/screenshots/report-map-popup.png"
+    },
+    {
+      "source": "docs/screenshots/presentation-fixed-completed-curve.png",
+      "source_sha256": "af8e800ef93e378a47e9c974c3fc6dcfefab12cbd0d1453f74dc88b0be34e6ec",
+      "crop_box_pixels": [
+        940,
+        190,
+        1455,
+        590
+      ],
+      "output": "docs/screenshots/report-completed-curve.png"
+    }
+  ],
+  "map_credit": "Map tiles and data: OpenStreetMap contributors; source [7] in the report."
+}

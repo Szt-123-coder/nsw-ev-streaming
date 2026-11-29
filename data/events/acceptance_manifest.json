@@ -1,0 +1,35 @@
+{
+  "source": "data/events/events.jsonl.gz",
+  "source_sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+  "event_file": "data/events/acceptance_events.jsonl",
+  "event_file_sha256": "52e8c55e0a9890ad7cd12c29b108877eec6fca943c0a4d50d8218f0a21030f25",
+  "selection": "three complete original sessions: overlapping connectors at one station plus another station; initial and changed prices",
+  "session_ids": [
+    "st_3be5054cec8f41a915cdde2a-6-202609140051",
+    "st_3be5054cec8f41a915cdde2a-4-202609140107",
+    "st_8714d31404c5b15544da2cbc-6-202609140053"
+  ],
+  "station_ids": [
+    "st_3be5054cec8f41a915cdde2a",
+    "st_8714d31404c5b15544da2cbc"
+  ],
+  "payloads_and_event_ids_unchanged": true,
+  "sequence_renumbered": true,
+  "validation": {
+    "events": 30,
+    "counts": {
+      "price_update": 4,
+      "session_start": 3,
+      "meter": 20,
+      "session_end": 3
+    },
+    "sessions": 3,
+    "station_ids_verified": true,
+    "ordering": "passed",
+    "unique_event_ids": "passed",
+    "session_lifecycle": "passed",
+    "price_deduplication": "passed"
+  },
+  "expected_energy_kwh": "109.29",
+  "expected_cost_aud": "75.41"
+}

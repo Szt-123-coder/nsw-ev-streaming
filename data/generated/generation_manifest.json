@@ -1,0 +1,34 @@
+{
+  "start": "2026-09-14",
+  "days": 1,
+  "seed": 5339,
+  "meter_every_minutes": 5,
+  "region": "NSW1",
+  "generator_sha256": "5db5579ff135b8d137dde2b44d630747e8be2351b3560614a6444f88c6a39167",
+  "station_input_sha256": "1cdb25e226c479a4a0abf82729606d9a55eb8a0f1c24c49e1d9db894626fab6b",
+  "model_clock": "Fixed AEST UTC+10; converted to UTC when events are built; no daylight-saving interpretation",
+  "source_url": "https://www.aemo.com.au/aemo/data/nem/priceanddemand/PRICE_AND_DEMAND_202609_NSW1.csv",
+  "wholesale_requested_hours": 24,
+  "wholesale_missing_hours": 0,
+  "wholesale_cache_sha256": {
+    "PRICE_AND_DEMAND_202609_NSW1.csv": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0"
+  },
+  "generated_files": {
+    "stations.csv": {
+      "sha256": "6cace2653e49885b7e48290755345c1b40bbf33e419621a1796e6f0880ae237a",
+      "rows": 431
+    },
+    "prices_hourly.csv": {
+      "sha256": "337c0d91cf3bc14975eb33ea0deb7f566e8a3baf493f661af50a25b5f7368d84",
+      "rows": 10344
+    },
+    "sessions.csv": {
+      "sha256": "55c87436f07e0928056ef670580462af2c01ceb4fff6f6cab5c0aed2664f743f",
+      "rows": 5138
+    },
+    "session_metering.csv": {
+      "sha256": "b049f1b0dc78263050ab82c1dd6dee4d9ef2ddfff99c0fc12bd1dd0f3f9f6f33",
+      "rows": 29001
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-20",
+  "status": "passed",
+  "url": "http://127.0.0.1:8051/",
+  "scope": "Edge visual inspection of actual B runtime with C store and D Dash app during the 30-event acceptance run",
+  "observed": [
+    "MQTT subscribed: B application subscriber; initial zero markers and zero events",
+    "Two received station markers appeared and OpenStreetMap tiles loaded",
+    "Active-session metrics and cumulative-energy curve changed during replay",
+    "Connector 6 completed while connector 4 remained selectable and active; switching changed the curve",
+    "Selected connector 4 curve remained visible after completion",
+    "Final display: 30 deliveries, zero rejected, zero active, three completed, 109.29 kWh",
+    "Selected Goulburn station price changed from AUD 0.69 to AUD 0.68 per kWh",
+    "Popup and details agree on address, operator, unavailable plug types, charger summary and latest price"
+  ],
+  "screenshots": [
+    "docs/screenshots/bd-acceptance-active-top.png",
+    "docs/screenshots/bd-acceptance-active-curve.png",
+    "docs/screenshots/bd-acceptance-completed-top.png",
+    "docs/screenshots/bd-acceptance-completed-curve.png",
+    "docs/screenshots/bd-acceptance-popup.png"
+  ],
+  "mobile_viewport_tested": false,
+  "independent_student_review_claimed": false,
+  "note": "summary.json records automated HTTP checks only; this separate record documents the subsequent browser inspection. No historical diagnostic record was rewritten."
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-20",
+  "status": "passed",
+  "scope": "Actual Edge browser during corrected 153-event replay through A publisher, B runtime, C EventStore and D Dash app",
+  "observed": [
+    "Received station count grew from 6 to 14 to 16 during original-price deliveries",
+    "Sixteen map markers were shown with actual OpenStreetMap tiles",
+    "Several stations were active concurrently; mutable marker colours changed with received state",
+    "Clicking the Tenterfield marker selected its address, operator, plug types and price",
+    "Selected Tenterfield session curve became active and remained visible after completion",
+    "Final page showed 153 deliveries, zero rejected, zero active, 17 complete and 452.82 kWh",
+    "Visible markers returned to non-active green at completion, unlike the pre-correction run"
+  ],
+  "screenshots": [
+    "docs/screenshots/presentation-fixed-growing-map.png",
+    "docs/screenshots/presentation-fixed-active-map.png",
+    "docs/screenshots/presentation-fixed-completed-map.png",
+    "docs/screenshots/presentation-fixed-completed-curve.png"
+  ],
+  "automated_summary": "validation/presentation_run_fixed/summary.json",
+  "not_all_window_traffic": true,
+  "video_recorded": false,
+  "mobile_tested": false,
+  "independent_student_review_claimed": false
+}

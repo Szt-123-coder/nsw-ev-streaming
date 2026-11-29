@@ -1,0 +1,11 @@
+# Instructor generator uses the standard library.
+# Member A MQTT client; B/C/D add their tested dependencies here.
+paho-mqtt==2.1.0
+# Member C event storage and analytics.
+duckdb==1.4.3
+# DuckDB's Python TIMESTAMPTZ result conversion requires pytz.
+pytz==2025.2
+# Member D map/dashboard and charging-progress plots (tested versions).
+dash==4.4.1
+dash-leaflet==1.1.3
+plotly==7.1.0

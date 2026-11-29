@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "published_acknowledged": 45311,
+  "resumed_from": 0,
+  "reconnects": 0,
+  "event_file_sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+  "broker": "127.0.0.1",
+  "port": 18884,
+  "topic": "comp5339/assignment2/final-full-stream-20261101/events/v1",
+  "tls": false,
+  "qos": 1,
+  "retain": false,
+  "interval_seconds": 0.1,
+  "started_at_utc": "2026-11-01T06:23:44.346795+00:00",
+  "all_events_acknowledged": true,
+  "minimum_send_gap_seconds": 0.10032945801503956,
+  "finished_at_utc": "2026-11-01T07:42:20.733536+00:00"
+}

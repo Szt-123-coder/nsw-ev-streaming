@@ -1,0 +1,32 @@
+[
+  {
+    "station_id": "st_3cc018f7b35b01bf257ec5df",
+    "field": "max_kw",
+    "old": "350.0",
+    "new": 175.0
+  },
+  {
+    "station_id": "st_47e90439b63371a2fbac1559",
+    "field": "max_kw",
+    "old": "350.0",
+    "new": 175.0
+  },
+  {
+    "station_id": "st_4d7a3249299a1c85e983358c",
+    "field": "max_kw",
+    "old": "350.0",
+    "new": 175.0
+  },
+  {
+    "station_id": "st_8714d31404c5b15544da2cbc",
+    "field": "max_kw",
+    "old": "350.0",
+    "new": 175.0
+  },
+  {
+    "station_id": "st_deae5478108c90d0ea093865",
+    "field": "max_kw",
+    "old": "350.0",
+    "new": 175.0
+  }
+]

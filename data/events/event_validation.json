@@ -1,0 +1,26 @@
+{
+  "events": 45311,
+  "counts": {
+    "price_update": 6034,
+    "session_start": 5138,
+    "meter": 29001,
+    "session_end": 5138
+  },
+  "sessions": 5138,
+  "station_ids_verified": true,
+  "ordering": "passed",
+  "unique_event_ids": "passed",
+  "session_lifecycle": "passed",
+  "price_deduplication": "passed",
+  "raw_hourly_prices": 10344,
+  "unchanged_prices_removed": 4310,
+  "input_sha256": {
+    "prices_hourly.csv": "337c0d91cf3bc14975eb33ea0deb7f566e8a3baf493f661af50a25b5f7368d84",
+    "sessions.csv": "55c87436f07e0928056ef670580462af2c01ceb4fff6f6cab5c0aed2664f743f",
+    "session_metering.csv": "b049f1b0dc78263050ab82c1dd6dee4d9ef2ddfff99c0fc12bd1dd0f3f9f6f33"
+  },
+  "demo_events": 7,
+  "demo_session_id": "st_1f7eb9b1b640f99aedd54838-2-202609140024",
+  "demo_station_id": "st_1f7eb9b1b640f99aedd54838",
+  "full_stream_minimum_replay_seconds": 4531.0
+}

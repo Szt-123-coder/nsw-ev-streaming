@@ -1,0 +1,4 @@
+431 stations, 10344 hourly prices, 5193 charging-sessions, 29266 meter-events -> validation/model_justification_20261101/broader_urban/generated/
+  urban    mean  31.5 min /  25.3 kWh   (ARENA 2023: 27.3 min / 27.0 kWh)
+  regional mean  27.8 min /  25.2 kWh   (ARENA 2023: 25.9 min / 24.5 kWh)
+  price $/kWh min 0.39  mean 0.66  max 0.91

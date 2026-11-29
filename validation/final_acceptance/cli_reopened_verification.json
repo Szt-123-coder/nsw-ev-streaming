@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "scope": "actual documented run_pipeline dashboard launcher; committed DB verified after tool termination and WAL recovery",
+  "metrics": {
+    "stored_events": 30,
+    "active_sessions": 0,
+    "completed_sessions": 3,
+    "total_energy_kwh": 109.29,
+    "total_cost_aud": 75.41
+  },
+  "checks": {
+    "a1_stations": 1956,
+    "mapped_stations": 431,
+    "unmatched_stations": 0,
+    "unmatched_events": 0,
+    "accepted_receipts": 30,
+    "duplicate_receipts": 0,
+    "rejected_receipts": 0,
+    "sessions_missing_start": 0,
+    "conflicting_active_connectors": 0
+  },
+  "payloads_equal": true,
+  "dashboard_visual_tested": true,
+  "screenshot": "docs/screenshots/bd-cli-completed-top.png",
+  "graceful_dashboard_shutdown_verified": false,
+  "termination_note": "The tool interrupt terminated the process without writing cli_final_snapshot.json. The pre-recovery DB/WAL were preserved outside the package and the committed DB was reopened and closed normally. No runtime shutdown snapshot was fabricated.",
+  "broker_reconnect_observed": true,
+  "broker_restart_message_retention_claimed": false
+}

@@ -1,0 +1,76 @@
+test_decreasing_meter_energy_rejected (test_member_a.MemberATests.test_decreasing_meter_energy_rejected) ... ok
+test_event_id_does_not_depend_on_replay_sequence (test_member_a.MemberATests.test_event_id_does_not_depend_on_replay_sequence) ... ok
+test_fixed_aest_to_utc (test_member_a.MemberATests.test_fixed_aest_to_utc) ... ok
+test_gzip_stream_roundtrip (test_member_a.MemberATests.test_gzip_stream_roundtrip) ... ok
+test_incomplete_session_rejected (test_member_a.MemberATests.test_incomplete_session_rejected) ... ok
+test_meter_before_start_rejected (test_member_a.MemberATests.test_meter_before_start_rejected) ... ok
+test_numeric_missing_and_nonfinite (test_member_a.MemberATests.test_numeric_missing_and_nonfinite) ... ok
+test_overlapping_same_connector_rejected (test_member_a.MemberATests.test_overlapping_same_connector_rejected) ... ok
+test_pacing_and_early_wakeup (test_member_a.MemberATests.test_pacing_and_early_wakeup) ... ok
+test_pacing_rejects_fast_or_nan_interval (test_member_a.MemberATests.test_pacing_rejects_fast_or_nan_interval) ... ok
+test_price_dedup_is_per_station (test_member_a.MemberATests.test_price_dedup_is_per_station) ... ok
+test_real_generated_stream_all_stations_and_sessions (test_member_a.MemberATests.test_real_generated_stream_all_stations_and_sessions) ... ok
+test_repeated_price_rejected_but_return_to_old_price_allowed (test_member_a.MemberATests.test_repeated_price_rejected_but_return_to_old_price_allowed) ... ok
+test_same_second_final_meter_before_end_then_next_start (test_member_a.MemberATests.test_same_second_final_meter_before_end_then_next_start) ... ok
+test_separate_connectors_can_overlap (test_member_a.MemberATests.test_separate_connectors_can_overlap) ... ok
+test_tampered_payload_rejected (test_member_a.MemberATests.test_tampered_payload_rejected) ... ok
+test_unknown_station_rejected (test_member_a.MemberATests.test_unknown_station_rejected) ... ok
+test_unordered_stream_rejected (test_member_a.MemberATests.test_unordered_stream_rejected) ... ok
+test_ack_only_after_receipt_commit_including_rejection (test_member_b.SubscriberTests.test_ack_only_after_receipt_commit_including_rejection) ... ok
+test_config_rejects_invalid_qos_and_timeout (test_member_b.SubscriberTests.test_config_rejects_invalid_qos_and_timeout) ... ok
+test_connectors_independent_and_missing_start_explicit (test_member_b.SubscriberTests.test_connectors_independent_and_missing_start_explicit) ... ok
+test_duplicate_and_invalid_do_not_mutate_business_state (test_member_b.SubscriberTests.test_duplicate_and_invalid_do_not_mutate_business_state) ... Rejected event None: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Rejected event None: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+Rejected event None: Message must be a JSON object
+Rejected event None: Missing envelope fields: connector_id, event_id, event_time, event_type, payload, schema_version, sequence, session_id, session_start_time, station_id
+ok
+test_failed_storage_not_acknowledged (test_member_b.SubscriberTests.test_failed_storage_not_acknowledged) ... ok
+test_late_price_and_restart_restore_committed_state (test_member_b.SubscriberTests.test_late_price_and_restart_restore_committed_state) ... ok
+test_lifecycle_and_json_snapshot (test_member_b.SubscriberTests.test_lifecycle_and_json_snapshot) ... ok
+test_reconnect_resubscribes_and_disconnect_clears_readiness (test_member_b.SubscriberTests.test_reconnect_resubscribes_and_disconnect_clears_readiness) ... ok
+test_rejected_connection_and_subscription_never_ready (test_member_b.SubscriberTests.test_rejected_connection_and_subscription_never_ready) ... ok
+test_retry_transient_failure (test_member_b.SubscriberTests.test_retry_transient_failure) ... ok
+test_subscription_downgrade_fails (test_member_b.SubscriberTests.test_subscription_downgrade_fails) ... ok
+test_a1_unchanged_and_station_mapping (test_member_c.MemberCTests.test_a1_unchanged_and_station_mapping) ... ok
+test_duplicate_and_changed_sequence_are_idempotent (test_member_c.MemberCTests.test_duplicate_and_changed_sequence_are_idempotent) ... ok
+test_extra_fields_preserved_without_polluting_typed_columns (test_member_c.MemberCTests.test_extra_fields_preserved_without_polluting_typed_columns) ... ok
+test_failed_write_rolls_back_whole_batch (test_member_c.MemberCTests.test_failed_write_rolls_back_whole_batch) ... ok
+test_independent_connectors (test_member_c.MemberCTests.test_independent_connectors) ... ok
+test_live_transitions_curve_and_completed_totals (test_member_c.MemberCTests.test_live_transitions_curve_and_completed_totals) ... ok
+test_malformed_unknown_and_tampered_are_audited (test_member_c.MemberCTests.test_malformed_unknown_and_tampered_are_audited) ... ok
+test_out_of_order_and_restart (test_member_c.MemberCTests.test_out_of_order_and_restart) ... ok
+test_session_identity_conflict_rejected (test_member_c.MemberCTests.test_session_identity_conflict_rejected) ... ok
+test_shared_store_thread_serialization (test_member_c.MemberCTests.test_shared_store_thread_serialization) ... ok
+test_source_destination_guard (test_member_c.MemberCTests.test_source_destination_guard) ... ok
+test_station_history_time_bounds_and_parameters (test_member_c.MemberCTests.test_station_history_time_bounds_and_parameters) ... ok
+test_app_layout_routes_and_update_callback (test_member_d.DashboardStoreTests.test_app_layout_routes_and_update_callback) ... ok
+test_empty_and_injection_style_selection_safe (test_member_d.DashboardStoreTests.test_empty_and_injection_style_selection_safe) ... ok
+test_full_visible_lifecycle_and_duplicate (test_member_d.DashboardStoreTests.test_full_visible_lifecycle_and_duplicate) ... ok
+test_live_markers_appear_only_after_events (test_member_d.DashboardStoreTests.test_live_markers_appear_only_after_events) ... ok
+test_marker_click_uses_actual_wildcard_input (test_member_d.DashboardStoreTests.test_marker_click_uses_actual_wildcard_input) ... ok
+test_marker_style_uses_mutable_path_options (test_member_d.DashboardStoreTests.test_marker_style_uses_mutable_path_options) ... ok
+test_new_station_populates_only_its_slot_preserving_selected_popup (test_member_d.DashboardStoreTests.test_new_station_populates_only_its_slot_preserving_selected_popup) ... ok
+test_offline_does_not_claim_mqtt_connection (test_member_d.DashboardStoreTests.test_offline_does_not_claim_mqtt_connection) ... ok
+test_offline_still_shows_all_stations (test_member_d.DashboardStoreTests.test_offline_still_shows_all_stations) ... ok
+test_query_failure_retains_values_and_invalidates_cache (test_member_d.DashboardStoreTests.test_query_failure_retains_values_and_invalidates_cache) ... ok
+test_b_health_maps_to_transport_status (test_member_d.PresentationTests.test_b_health_maps_to_transport_status) ... ok
+test_completed_session_retention_and_station_switch (test_member_d.PresentationTests.test_completed_session_retention_and_station_switch) ... ok
+test_energy_curve_uses_readings_not_running_sum (test_member_d.PresentationTests.test_energy_curve_uses_readings_not_running_sum) ... ok
+test_popup_has_current_and_historical_metric_and_curve (test_member_d.PresentationTests.test_popup_has_current_and_historical_metric_and_curve) ... ok
+test_run_dashboard_uses_runtime_store_and_health (test_member_d.PresentationTests.test_run_dashboard_uses_runtime_store_and_health) ... ok
+test_synthetic_display_name_and_charger_summary (test_member_d.PresentationTests.test_synthetic_display_name_and_charger_summary) ... ok
+test_transport_status_is_explicit_and_counts_rejections (test_member_d.PresentationTests.test_transport_status_is_explicit_and_counts_rejections) ... ok
+test_unknown_is_not_idle (test_member_d.PresentationTests.test_unknown_is_not_idle) ... ok
+test_original_30_event_fixture_preserved (test_presentation.PresentationFixtureTests.test_original_30_event_fixture_preserved) ... ok
+test_source_identity_and_complete_lifecycles (test_presentation.PresentationFixtureTests.test_source_identity_and_complete_lifecycles) ... ok
+test_totals_and_parallel_connectors_from_selected_events (test_presentation.PresentationFixtureTests.test_totals_and_parallel_connectors_from_selected_events) ... ok
+test_window_and_explicit_original_price_bootstrap (test_presentation.PresentationFixtureTests.test_window_and_explicit_original_price_bootstrap) ... ok
+test_invalid_timeouts_and_changed_stream_are_rejected (test_publisher_recovery.PublisherRecoveryTests.test_invalid_timeouts_and_changed_stream_are_rejected) ... ok
+test_killed_process_resumes_without_resending_acknowledged_prefix (test_publisher_recovery.PublisherRecoveryTests.test_killed_process_resumes_without_resending_acknowledged_prefix) ... ok
+test_lost_puback_reconnects_and_replays_uncertain_event (test_publisher_recovery.PublisherRecoveryTests.test_lost_puback_reconnects_and_replays_uncertain_event) ... ok
+test_timeout_preserves_cursor_and_explicit_resume_completes (test_publisher_recovery.PublisherRecoveryTests.test_timeout_preserves_cursor_and_explicit_resume_completes) ... ok
+
+----------------------------------------------------------------------
+Ran 67 tests in 177.201s
+
+OK

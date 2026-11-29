@@ -1,0 +1,53 @@
+:root { color-scheme: light; font-family: Inter, "Segoe UI", Arial, sans-serif; color: #243449; background: #f3f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.dashboard-shell { max-width: 1560px; margin: 0 auto; padding: 26px 32px 18px; }
+.page-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.6px; color: #526781; }
+h1 { margin: 6px 0; font-size: 30px; letter-spacing: -.7px; color: #152a43; }
+.subtitle { margin: 0; font-size: 13px; color: #61738a; }
+.status-box { max-width: 440px; font-size: 13px; text-align: right; line-height: 1.6; }
+.mode-badge { display: inline-block; border-radius: 4px; padding: 2px 8px; background: #e0f0ea; color: #16614f; font-size: 11px; font-weight: 600; letter-spacing: .6px; }
+.status-secondary { font-size: 11px; color: #61738a; overflow-wrap: anywhere; }
+.metrics-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.metric-card { background: white; border: 1px solid #e0e7ef; border-radius: 10px; padding: 18px 22px; }
+.metric-label { font-size: 12px; color: #526781; }
+.metric-value { font-size: 30px; font-weight: 600; letter-spacing: -.5px; min-height: 43px; font-variant-numeric: tabular-nums; }
+.metric-card small { font-size: 11px; color: #6a7b90; }
+.dashboard-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(350px, 1fr); gap: 20px; align-items: start; }
+.map-panel, .detail-panel, .curve-panel, .history-panel { border: 1px solid #e0e7ef; border-radius: 10px; background: white; overflow: hidden; }
+.panel-heading { display: flex; gap: 12px; justify-content: space-between; align-items: center; }
+.map-panel > .panel-heading { padding: 17px 20px; }
+h2 { margin: 0; font-size: 15px; font-weight: 600; color: #21364e; }
+h3 { margin: 12px 0 4px; font-size: 17px; color: #152a43; overflow-wrap: anywhere; }
+.panel-note { font-size: 11px; color: #61738a; }
+.right-column { display: grid; gap: 16px; min-width: 0; }
+.detail-panel, .curve-panel, .history-panel { padding: 17px 20px; }
+.station-id { display: block; font-size: 10px; color: #6a7b90; overflow-wrap: anywhere; }
+dl { margin: 10px 0 0; }
+.detail-row { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 10px; padding: 5px 0; font-size: 12px; }
+dt { color: #61738a; } dd { margin: 0; overflow-wrap: anywhere; }
+.session-state { font-size: 11px; color: #16826a; }
+label { display: block; font-size: 11px; color: #61738a; margin: 13px 0 6px; }
+.chart-note { display: block; color: #61738a; font-size: 11px; }
+.history-total { padding: 14px 0 10px; font-size: 12px; }
+.history-table { border-collapse: collapse; width: 100%; font-size: 11px; }
+.history-table th { text-align: left; color: #61738a; font-weight: 500; }
+.history-table td, .history-table th { padding: 7px 0; border-bottom: 1px solid #edf1f6; }
+.history-table td:not(:first-child), .history-table th:not(:first-child) { text-align: right; }
+.map-legend { display: flex; flex-wrap: wrap; gap: 16px; padding: 14px 20px 6px; font-size: 11px; }
+.map-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.map-legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+.map-note { color: #61738a; font-size: 11px; padding: 0 20px 12px; margin-bottom: 0; }
+.popup-price { display: block; color: #16614f; padding: 8px 0 3px; }
+.synthetic-note { display: block; color: #607086; font-size: 11px; margin-top: 2px; }
+.leaflet-popup-content { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; line-height: 1.5; }
+.leaflet-popup-content p { margin: 6px 0; }
+.leaflet-popup-content small { display: block; margin-top: 5px; color: #61738a; }
+.empty-note { font-size: 12px; color: #61738a; line-height: 1.6; }
+.error-banner:not(:empty) { padding: 12px 16px; background: #fff1ee; color: #9d3424; border-radius: 6px; margin-bottom: 15px; font-size: 13px; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 18px; color: #61738a; font-size: 11px; }
+@media (max-width: 1000px) { .dashboard-shell { padding: 20px; } .dashboard-grid { grid-template-columns: 1fr; } .right-column { grid-template-columns: 1fr 1fr; } .history-panel { grid-column: 1 / -1; } }
+@media (max-width: 650px) { .dashboard-shell { padding: 16px; } .page-header { display: block; } .status-box { text-align: left; margin-top: 14px; } .metrics-grid { grid-template-columns: 1fr; gap: 10px; } .metric-card { padding: 14px 18px; } .right-column { grid-template-columns: 1fr; } .panel-heading { flex-wrap: wrap; } #station-map { height: 420px !important; } }
+.popup-history { color: #243449; margin-top: 2px; }
+.popup-curve-title { margin-top: 8px; font-weight: 600; font-size: 12px; color: #243449; }

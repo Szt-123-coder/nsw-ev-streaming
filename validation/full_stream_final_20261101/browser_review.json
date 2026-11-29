@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "before": {
+    "events": "3,147 unique stored events",
+    "points": 1,
+    "popup": "NRMA \u00b7 15 Victory St, Braidwood\nSynthetic display name (operator + address)\n\n15 Victory St, Braidwood, NSW 2622, Australia\n\nOperator: NRMA\nPlug types: CCS (Type 2) | CHAdeMO\nCharger: DC \u00b7 50 kW \u00b7 4 connectors\nAUD 0.71/kWh\nActive session \u00b7 1 / 4 connectors occupied\nHistory: 2 completed sessions \u00b7 28.04 kWh\nPrice time (UTC): 2026-09-13T21:00:00+00:00\nCharging progress (kWh) \u00b7 Connector 2 \u00b7 Active\n20:55\n20:56\n0\n1\n2\n3\n\u00d7",
+    "stations": "431 of 431 stations with received events"
+  },
+  "after": {
+    "events": "3,725 unique stored events",
+    "points": 6,
+    "popup": "NRMA \u00b7 15 Victory St, Braidwood\nSynthetic display name (operator + address)\n\n15 Victory St, Braidwood, NSW 2622, Australia\n\nOperator: NRMA\nPlug types: CCS (Type 2) | CHAdeMO\nCharger: DC \u00b7 50 kW \u00b7 4 connectors\nAUD 0.71/kWh\nActive session \u00b7 1 / 4 connectors occupied\nHistory: 2 completed sessions \u00b7 28.04 kWh\nPrice time (UTC): 2026-09-13T21:00:00+00:00\nCharging progress (kWh) \u00b7 Connector 2 \u00b7 Active\n21:00\n21:10\n21:20\n0\n10\n20\n\u00d7",
+    "stations": "431 of 431 stations with received events"
+  },
+  "curve_grew": true,
+  "popup_remained_open": true,
+  "completed_curve_retained": true,
+  "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+  "session_id": "st_4ce3915c462a1b2a0ccb4ee0-2-202609140651",
+  "source": "Actual Chrome DOM and screenshots during the fresh uninterrupted complete MQTT replay; no direct fixture injection.",
+  "screenshot_before": "docs/screenshots/final-full-curve-before.png",
+  "screenshot_growing": "docs/screenshots/final-full-curve-growing.png",
+  "screenshot_report": "docs/screenshots/final-full-viewport.png",
+  "map_zoom_controls_tested": true,
+  "popup_close_tested": true,
+  "completed": {
+    "events": "4,324 unique stored events",
+    "points": 8,
+    "popup": "NRMA \u00b7 15 Victory St, Braidwood\nSynthetic display name (operator + address)\n\n15 Victory St, Braidwood, NSW 2622, Australia\n\nOperator: NRMA\nPlug types: CCS (Type 2) | CHAdeMO\nCharger: DC \u00b7 50 kW \u00b7 4 connectors\nAUD 0.71/kWh\nNo active sessions \u00b7 0 / 4 connectors occupied\nHistory: 3 completed sessions \u00b7 59.16 kWh\nPrice time (UTC): 2026-09-13T21:00:00+00:00\nCharging progress (kWh) \u00b7 Connector 2 \u00b7 Completed\n21:00\n21:15\n21:30\n0\n10\n20\n30\n\u00d7",
+    "stations": "431 of 431 stations with received events"
+  },
+  "screenshot_completed": "docs/screenshots/final-full-curve-completed.png",
+  "popup_reopened": true,
+  "reopened": {
+    "events": "6,760 unique stored events",
+    "points": 8,
+    "popup": "NRMA \u00b7 15 Victory St, Braidwood\nSynthetic display name (operator + address)\n\n15 Victory St, Braidwood, NSW 2622, Australia\n\nOperator: NRMA\nPlug types: CCS (Type 2) | CHAdeMO\nCharger: DC \u00b7 50 kW \u00b7 4 connectors\nAUD 0.68/kWh\nNo active sessions \u00b7 0 / 4 connectors occupied\nHistory: 3 completed sessions \u00b7 59.16 kWh\nPrice time (UTC): 2026-09-13T22:00:00+00:00\nCharging progress (kWh) \u00b7 Connector 2 \u00b7 Completed\n21:00\n21:15\n21:30\n0\n10\n20\n30\n\u00d7"
+  },
+  "browser_errors": [],
+  "connector_selection_scope": "Automated model/HTTP and independent-connector checks; actual browser proof covers selected-session growth, completion, popup close/reopen and map zoom."
+}

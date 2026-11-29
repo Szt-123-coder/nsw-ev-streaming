@@ -1,0 +1,47 @@
+{
+  "station_inputs_byte_identical": true,
+  "databases": {
+    "assignment2.duckdb": {
+      "event_payloads_equal": true,
+      "events": 45311,
+      "metrics": {
+        "stored_events": 45311,
+        "active_sessions": 0,
+        "completed_sessions": 5138,
+        "total_energy_kwh": "129668.430000",
+        "total_cost_aud": "88797.800000"
+      },
+      "receipt_sequence_after_compaction": "new duplicate receipt committed successfully",
+      "dashboard_http": 200,
+      "rendered_stations": 431
+    },
+    "presentation_live_fixed.duckdb": {
+      "event_payloads_equal": true,
+      "events": 153,
+      "metrics": {
+        "stored_events": 153,
+        "active_sessions": 0,
+        "completed_sessions": 17,
+        "total_energy_kwh": "452.820000",
+        "total_cost_aud": "302.760000"
+      },
+      "receipt_sequence_after_compaction": "new duplicate receipt committed successfully",
+      "dashboard_http": 200,
+      "rendered_stations": 16
+    },
+    "live_acceptance.duckdb": {
+      "event_payloads_equal": true,
+      "events": 30,
+      "metrics": {
+        "stored_events": 30,
+        "active_sessions": 0,
+        "completed_sessions": 3,
+        "total_energy_kwh": "109.290000",
+        "total_cost_aud": "75.410000"
+      },
+      "receipt_sequence_after_compaction": "new duplicate receipt committed successfully",
+      "dashboard_http": 200,
+      "rendered_stations": 2
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "Load dynamic-popup callback registration correction; broker and publisher uninterrupted. Same database and persistent subscriber ID.",
+  "utc": "2026-11-01T06:20:49.306690+00:00",
+  "committed_events_before_restart": 13069,
+  "publisher_checkpoint_at_restart": 13160,
+  "dashboard_app_sha256": "d41427edd1e39258bacc1f8ca84a14995531c00cca5485f4ef61885e11ab30b2"
+}

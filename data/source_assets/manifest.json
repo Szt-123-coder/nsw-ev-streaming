@@ -1,0 +1,19 @@
+{
+  "description": "Submission-only A1 snapshot: ABS regional boundaries omitted; original station and region attributes retained. Core region geometry is an empty polygon to retain its NOT NULL constraint; staging region geometry is NULL.",
+  "files": [
+    {
+      "asset": "task4.duckdb.gz",
+      "destination": "data/assignment1/task4.duckdb",
+      "sha256": "b34c70e3fda7e9934daf9edd3aab5acc2d0d154deb4ac79ce1d4e711fa5b433e",
+      "size_bytes": 8400896
+    },
+    {
+      "asset": "PRICE_AND_DEMAND_202609_NSW1.csv",
+      "destination": "data/generated/aemo_cache/PRICE_AND_DEMAND_202609_NSW1.csv",
+      "sha256": "85af3e1f68823c3eef87fcc98e5fa605c609b568ec64d6ef36b96722f8db8cd0",
+      "size_bytes": 396276
+    }
+  ],
+  "original_a1_sha256": "350bab0c770e4aef2f4e455590b6d412e6acf56b97193da567f3a15c10b984b4",
+  "packaging_change": "No original ABS boundary coordinates are included. Station point geometry, latitude/longitude, region codes/names and all table definitions are retained."
+}

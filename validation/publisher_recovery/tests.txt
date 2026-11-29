@@ -1,0 +1,9 @@
+test_invalid_timeouts_and_changed_stream_are_rejected (test_publisher_recovery.PublisherRecoveryTests.test_invalid_timeouts_and_changed_stream_are_rejected) ... ok
+test_killed_process_resumes_without_resending_acknowledged_prefix (test_publisher_recovery.PublisherRecoveryTests.test_killed_process_resumes_without_resending_acknowledged_prefix) ... ok
+test_lost_puback_reconnects_and_replays_uncertain_event (test_publisher_recovery.PublisherRecoveryTests.test_lost_puback_reconnects_and_replays_uncertain_event) ... ok
+test_timeout_preserves_cursor_and_explicit_resume_completes (test_publisher_recovery.PublisherRecoveryTests.test_timeout_preserves_cursor_and_explicit_resume_completes) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.343s
+
+OK

@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "method": "offline import; independent source-to-database comparison",
+  "event_counts": {
+    "price_update": 6034,
+    "session_start": 5138,
+    "meter": 29001,
+    "session_end": 5138
+  },
+  "metrics": {
+    "stored_events": 45311,
+    "active_sessions": 0,
+    "completed_sessions": 5138,
+    "total_energy_kwh": "129668.430000",
+    "total_cost_aud": "88797.800000"
+  },
+  "full_payloads_equal": true,
+  "all_session_totals_equal": true,
+  "a1_tables_preserved": [
+    {
+      "table": "core.charger_characteristic",
+      "rows": 431,
+      "row_hash_xor": "3378213509510172700"
+    },
+    {
+      "table": "core.charger_record",
+      "rows": 1958,
+      "row_hash_xor": "3148799802328132489"
+    },
+    {
+      "table": "core.charging_location",
+      "rows": 1956,
+      "row_hash_xor": "7007518149184052742"
+    },
+    {
+      "table": "core.geographic_region",
+      "rows": 28,
+      "row_hash_xor": "12178337994724552983"
+    },
+    {
+      "table": "core.operator",
+      "rows": 49,
+      "row_hash_xor": "11917338296641423506"
+    },
+    {
+      "table": "core.station_source_lineage",
+      "rows": 1958,
+      "row_hash_xor": "13635857981026453413"
+    },
+    {
+      "table": "qa.validation_result",
+      "rows": 26,
+      "row_hash_xor": "4803462861738362057"
+    },
+    {
+      "table": "staging.task2_charger_record_source",
+      "rows": 1958,
+      "row_hash_xor": "3148799802328132489"
+    },
+    {
+      "table": "staging.task2_sa4_region_source",
+      "rows": 28,
+      "row_hash_xor": "6451523611510307206"
+    },
+    {
+      "table": "staging.task2_station_record_map",
+      "rows": 1958,
+      "row_hash_xor": "1778628299164769470"
+    },
+    {
+      "table": "staging.task2_station_source",
+      "rows": 1956,
+      "row_hash_xor": "11380027746515601035"
+    },
+    {
+      "table": "staging.task3_augmentation_typed",
+      "rows": 431,
+      "row_hash_xor": "5819016572851651610"
+    }
+  ],
+  "unmatched_stations": 0,
+  "unmatched_events": 0,
+  "meter_monotonicity": "passed",
+  "connector_session_overlap": "none",
+  "a1_sha256": "b34c70e3fda7e9934daf9edd3aab5acc2d0d154deb4ac79ce1d4e711fa5b433e",
+  "event_stream_sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+  "query_timings": {
+    "current_and_historical_metrics": {
+      "median_ms": 5.142,
+      "returned_rows": 1,
+      "samples": 5
+    },
+    "station_event_history": {
+      "median_ms": 0.722,
+      "returned_rows": 133,
+      "samples": 5
+    },
+    "session_curve": {
+      "median_ms": 0.644,
+      "returned_rows": 7,
+      "samples": 5
+    },
+    "map_station_state": {
+      "median_ms": 8.943,
+      "returned_rows": 431,
+      "samples": 5
+    }
+  },
+  "full_dataset_mqtt_replayed": false,
+  "a2_database_sha256": "f8f0e41e2592864a6f70ed46ba4da8953542edc02ecceb19ab21ba39f940b404"
+}

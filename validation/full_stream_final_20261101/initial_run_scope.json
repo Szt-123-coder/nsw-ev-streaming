@@ -1,0 +1,8 @@
+{
+  "source_zip_sha256": "1050ef920c92128b45e47dce29641c75298780a324417a153c5737b8d944a655",
+  "event_stream_sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+  "dashboard_app_sha256": "d920b6dc3f5f514ebb9ef1bb24b79600d65ca23a43dde7418639e10f270df8a3",
+  "plan": "Uninterrupted fresh A publisher -> local real MQTT broker -> actual B subscriber -> C store -> live D dashboard; verify entire received payload set after completion. No offline event import into this destination.",
+  "full_stream_replayed": false,
+  "status": "running"
+}

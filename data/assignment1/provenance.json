@@ -1,0 +1,14 @@
+{
+  "source_archive": "COMP5339_Assignment1(4).zip",
+  "source_archive_sha256": "8eb7d308611abc2f4b899c442ebcf8447b4a5eb3a550f237273c5ec52096bbf8",
+  "input_snapshots_unchanged": true,
+  "instructor_generator_unchanged": true,
+  "other_members_source_unchanged": true,
+  "repository_packaging": {
+    "profile": "ABS regional boundary geometries omitted; see SLIM_DATABASE_PROFILE.md",
+    "original_flags_describe": "Original A1 import and project integration before submission packaging",
+    "original_task4_sha256": "350bab0c770e4aef2f4e455590b6d412e6acf56b97193da567f3a15c10b984b4",
+    "current_task4_sha256": "b34c70e3fda7e9934daf9edd3aab5acc2d0d154deb4ac79ce1d4e711fa5b433e",
+    "station_and_region_attributes_retained": true
+  }
+}

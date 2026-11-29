@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional loopback-only broker and integration test, not required for a shared broker.
+amqtt==0.11.3

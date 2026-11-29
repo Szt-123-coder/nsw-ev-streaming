@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "date_local": "2026-11-01",
+  "timezone": "Australia/Sydney",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "tested_python": "Existing project Python 3.13 environment with versions matching requirements-local.txt",
+  "source_zip_sha256": "470f3471576978b53e5c26ad8b09d8b9c8e336fa801263151cb0cbdcaad64981",
+  "test_count": 68,
+  "clean_environment_created": false,
+  "fresh_local_mqtt_events": 30,
+  "dashboard_http_callbacks_tested": true,
+  "fresh_browser_test_of_slim_version": false,
+  "full_stream_replayed_over_mqtt": false,
+  "ten_selected_artifacts_byte_identical": true,
+  "database_comparison_to_previous_full_version": "All table definitions and non-boundary values matched except documented provenance changes; A2 payloads/receipts unchanged.",
+  "documentation_revision": "Report figures and final handoff documentation updated; application source unchanged.",
+  "note": "The copied JSON files retain their actual run paths. Those temporary review paths are not part of this submission; rerun the documented tools with new paths."
+}

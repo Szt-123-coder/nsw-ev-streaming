@@ -1,0 +1,7 @@
+{
+  "host": "127.0.0.1",
+  "port": 18884,
+  "topic": "comp5339/assignment2/final-full-stream-20261101/events/v1",
+  "qos": 1,
+  "timeout_seconds": 15
+}

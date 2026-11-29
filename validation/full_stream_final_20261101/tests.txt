@@ -1,0 +1,9 @@
+......................Rejected event None: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Rejected event None: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+Rejected event None: Message must be a JSON object
+Rejected event None: Missing envelope fields: connector_id, event_id, event_time, event_type, payload, schema_version, sequence, session_id, session_start_time, station_id
+..................................................
+----------------------------------------------------------------------
+Ran 72 tests in 22.475s
+
+OK

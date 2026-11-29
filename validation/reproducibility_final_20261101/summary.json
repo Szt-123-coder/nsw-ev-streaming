@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "scope": "Fresh prepare/generate/events on this Windows environment using bundled AEMO cache; not a new macOS/Linux execution",
+  "selected_artifact_count": 10,
+  "comparisons": [
+    {
+      "file": "data/prepared/stations_input.csv",
+      "byte_identical": true,
+      "sha256": "1cdb25e226c479a4a0abf82729606d9a55eb8a0f1c24c49e1d9db894626fab6b"
+    },
+    {
+      "file": "data/prepared/station_metadata.csv",
+      "byte_identical": true,
+      "sha256": "fbb724d93315e0f9a9c559fbad50c4523f473a0527b6f6876eb6b1c814cd6a52"
+    },
+    {
+      "file": "data/prepared/station_mapping_audit.csv",
+      "byte_identical": true,
+      "sha256": "15ddf6d40e4ba55f00b4b61379c4e173d8fd69680bacee5d75ff6c679a4cbc6f"
+    },
+    {
+      "file": "data/generated/stations.csv",
+      "byte_identical": true,
+      "sha256": "6cace2653e49885b7e48290755345c1b40bbf33e419621a1796e6f0880ae237a"
+    },
+    {
+      "file": "data/generated/prices_hourly.csv",
+      "byte_identical": true,
+      "sha256": "337c0d91cf3bc14975eb33ea0deb7f566e8a3baf493f661af50a25b5f7368d84"
+    },
+    {
+      "file": "data/generated/sessions.csv",
+      "byte_identical": true,
+      "sha256": "55c87436f07e0928056ef670580462af2c01ceb4fff6f6cab5c0aed2664f743f"
+    },
+    {
+      "file": "data/generated/session_metering.csv",
+      "byte_identical": true,
+      "sha256": "b049f1b0dc78263050ab82c1dd6dee4d9ef2ddfff99c0fc12bd1dd0f3f9f6f33"
+    },
+    {
+      "file": "data/events/events.jsonl.gz",
+      "byte_identical": true,
+      "sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef"
+    },
+    {
+      "file": "data/events/demo_events.jsonl",
+      "byte_identical": true,
+      "sha256": "b009bad1b6ce670810b0ceb0eae65a00593e9747610feddf9e62a573767e0e85"
+    },
+    {
+      "file": "data/events/message_examples.json",
+      "byte_identical": true,
+      "sha256": "74b9079a3e6d3a94d89b3429f1b3a3a735b902deb2617fd07f3ecef42b3b63ef"
+    }
+  ],
+  "generation_manifest_content_equal": true,
+  "generator_sha256": "5db5579ff135b8d137dde2b44d630747e8be2351b3560614a6444f88c6a39167",
+  "instructor_algorithm_changed": false,
+  "text_policy": "Instructor source and plain demo JSON/JSONL use LF. Historical run records retain their original CRLF-era hashes."
+}

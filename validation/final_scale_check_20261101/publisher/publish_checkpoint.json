@@ -1,0 +1,13 @@
+{
+  "identity": {
+    "event_file_sha256": "887f44aa8426c30454245d58e36afbdae42a75e3d909eb0759ed3f17e1d825c0",
+    "broker": "127.0.0.1",
+    "port": 59840,
+    "topic": "comp5339/assignment2/acceptance/29a28d974bc54af180e80cfb0ffbbda6",
+    "tls": false,
+    "qos": 1
+  },
+  "next_index": 459,
+  "last_event_id": "59da0dfdfe1700afd9a36912fd878f2777c2d65734da54b1144c283f4b1ed593",
+  "client_id": "publisher-e7cbd33fe4884429"
+}

@@ -1,0 +1,12 @@
+{
+  "prepared/stations_input.csv": true,
+  "prepared/station_metadata.csv": true,
+  "prepared/station_mapping_audit.csv": true,
+  "generated/stations.csv": true,
+  "generated/prices_hourly.csv": true,
+  "generated/sessions.csv": true,
+  "generated/session_metering.csv": true,
+  "events/events.jsonl.gz": true,
+  "events/demo_events.jsonl": true,
+  "events/message_examples.json": true
+}

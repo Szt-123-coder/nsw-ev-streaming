@@ -1,0 +1,17 @@
+{
+  "assignment2.duckdb": {
+    "constraints": "identical",
+    "indexes": "identical",
+    "views": "identical"
+  },
+  "presentation_live_fixed.duckdb": {
+    "constraints": "identical",
+    "indexes": "identical",
+    "views": "identical"
+  },
+  "live_acceptance.duckdb": {
+    "constraints": "identical",
+    "indexes": "identical",
+    "views": "identical"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "fresh_virtual_environment": true,
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "files": {
+    "prepared/stations_input.csv": {
+      "sha256": "1cdb25e226c479a4a0abf82729606d9a55eb8a0f1c24c49e1d9db894626fab6b",
+      "matches_submission": true
+    },
+    "prepared/station_metadata.csv": {
+      "sha256": "fbb724d93315e0f9a9c559fbad50c4523f473a0527b6f6876eb6b1c814cd6a52",
+      "matches_submission": true
+    },
+    "prepared/station_mapping_audit.csv": {
+      "sha256": "15ddf6d40e4ba55f00b4b61379c4e173d8fd69680bacee5d75ff6c679a4cbc6f",
+      "matches_submission": true
+    },
+    "generated/stations.csv": {
+      "sha256": "6cace2653e49885b7e48290755345c1b40bbf33e419621a1796e6f0880ae237a",
+      "matches_submission": true
+    },
+    "generated/prices_hourly.csv": {
+      "sha256": "337c0d91cf3bc14975eb33ea0deb7f566e8a3baf493f661af50a25b5f7368d84",
+      "matches_submission": true
+    },
+    "generated/sessions.csv": {
+      "sha256": "55c87436f07e0928056ef670580462af2c01ceb4fff6f6cab5c0aed2664f743f",
+      "matches_submission": true
+    },
+    "generated/session_metering.csv": {
+      "sha256": "b049f1b0dc78263050ab82c1dd6dee4d9ef2ddfff99c0fc12bd1dd0f3f9f6f33",
+      "matches_submission": true
+    },
+    "events/events.jsonl.gz": {
+      "sha256": "52800acd3b2f035b1bb34005ba8f4d9da3b54adfe87ed9bca36828556b8422ef",
+      "matches_submission": true
+    },
+    "events/demo_events.jsonl": {
+      "sha256": "b009bad1b6ce670810b0ceb0eae65a00593e9747610feddf9e62a573767e0e85",
+      "matches_submission": true
+    },
+    "events/message_examples.json": {
+      "sha256": "74b9079a3e6d3a94d89b3429f1b3a3a735b902deb2617fd07f3ecef42b3b63ef",
+      "matches_submission": true
+    }
+  },
+  "count": 10,
+  "note": "New macOS venv installed from requirements-local.txt; baseline business files were not overwritten."
+}

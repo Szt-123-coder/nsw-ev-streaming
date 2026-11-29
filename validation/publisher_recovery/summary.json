@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "Real local amqtt broker, independent subscriber, TCP proxy dropping PUBACK; killed CLI process and cursor resume",
+  "checks": [
+    "lost PUBACK followed by automatic reconnection and ordered recovery",
+    "per-event timeout preserves checkpoint",
+    "resume rejects changed event source or target",
+    "killed process resumes without resending acknowledged prefix",
+    "completed resume sends no additional events",
+    "invalid timeout validation",
+    "recovered publications retain pacing"
+  ],
+  "exit_code": 0
+}

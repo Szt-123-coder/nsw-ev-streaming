@@ -1,0 +1,329 @@
+{
+  "a1": [
+    {
+      "table": "core.charger_characteristic",
+      "rows": 431,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "core.charger_record",
+      "rows": 1958,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "core.charging_location",
+      "rows": 1956,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "core.geographic_region",
+      "rows": 28,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "core.operator",
+      "rows": 49,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "core.station_source_lineage",
+      "rows": 1958,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "qa.validation_result",
+      "rows": 26,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "staging.task2_charger_record_source",
+      "rows": 1958,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "staging.task2_sa4_region_source",
+      "rows": 28,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "staging.task2_station_record_map",
+      "rows": 1958,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "staging.task2_station_source",
+      "rows": 1956,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    },
+    {
+      "table": "staging.task3_augmentation_typed",
+      "rows": 431,
+      "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+    }
+  ],
+  "databases": [
+    {
+      "file": "assignment2.duckdb",
+      "original_bytes": 98840576,
+      "slim_bytes": 46411776,
+      "tables": [
+        {
+          "table": "a2.events",
+          "rows": 45311,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.provenance",
+          "rows": 7,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.receipts",
+          "rows": 45311,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.station_metadata",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charger_characteristic",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charger_record",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charging_location",
+          "rows": 1956,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.geographic_region",
+          "rows": 28,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.operator",
+          "rows": 49,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.station_source_lineage",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "qa.validation_result",
+          "rows": 26,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_charger_record_source",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_sa4_region_source",
+          "rows": 28,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_station_record_map",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_station_source",
+          "rows": 1956,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task3_augmentation_typed",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        }
+      ]
+    },
+    {
+      "file": "presentation_live_fixed.duckdb",
+      "original_bytes": 36712448,
+      "slim_bytes": 11546624,
+      "tables": [
+        {
+          "table": "a2.events",
+          "rows": 153,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.provenance",
+          "rows": 7,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.receipts",
+          "rows": 153,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.station_metadata",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charger_characteristic",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charger_record",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charging_location",
+          "rows": 1956,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.geographic_region",
+          "rows": 28,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.operator",
+          "rows": 49,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.station_source_lineage",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "qa.validation_result",
+          "rows": 26,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_charger_record_source",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_sa4_region_source",
+          "rows": 28,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_station_record_map",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_station_source",
+          "rows": 1956,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task3_augmentation_typed",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        }
+      ]
+    },
+    {
+      "file": "live_acceptance.duckdb",
+      "original_bytes": 36974592,
+      "slim_bytes": 11546624,
+      "tables": [
+        {
+          "table": "a2.events",
+          "rows": 30,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.provenance",
+          "rows": 7,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.receipts",
+          "rows": 30,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "a2.station_metadata",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charger_characteristic",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charger_record",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.charging_location",
+          "rows": 1956,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.geographic_region",
+          "rows": 28,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.operator",
+          "rows": 49,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "core.station_source_lineage",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "qa.validation_result",
+          "rows": 26,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_charger_record_source",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_sa4_region_source",
+          "rows": 28,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_station_record_map",
+          "rows": 1958,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task2_station_source",
+          "rows": 1956,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        },
+        {
+          "table": "staging.task3_augmentation_typed",
+          "rows": 431,
+          "preserved": "all values except explicitly removed ABS geometries and recorded provenance changes"
+        }
+      ]
+    }
+  ],
+  "original_a1_sha256": "350bab0c770e4aef2f4e455590b6d412e6acf56b97193da567f3a15c10b984b4",
+  "slim_a1_sha256": "b34c70e3fda7e9934daf9edd3aab5acc2d0d154deb4ac79ce1d4e711fa5b433e"
+}

@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "transport": "real local MQTT: A publisher -> actual B SubscriberRuntime -> C EventStore -> D Dash HTTP callbacks",
+  "database": "database/final_scale_check_20261101.duckdb",
+  "published_events": 459,
+  "station_count": 431,
+  "session_count": 3,
+  "max_simultaneous_same_station": 2,
+  "completed_curves_checked": 3,
+  "metrics": {
+    "stored_events": 459,
+    "active_sessions": 0,
+    "completed_sessions": 3,
+    "total_energy_kwh": 109.29,
+    "total_cost_aud": 75.41
+  },
+  "checks": {
+    "a1_stations": 1956,
+    "mapped_stations": 431,
+    "unmatched_stations": 0,
+    "unmatched_events": 0,
+    "accepted_receipts": 459,
+    "duplicate_receipts": 0,
+    "rejected_receipts": 0,
+    "sessions_missing_start": 0,
+    "conflicting_active_connectors": 0
+  },
+  "payloads_equal": true,
+  "health": {
+    "connected": true,
+    "failed": false,
+    "error": null,
+    "revision": 459,
+    "deliveries": {
+      "accepted": 459,
+      "deliveries": 459
+    },
+    "last_result": {
+      "event_id": "59da0dfdfe1700afd9a36912fd878f2777c2d65734da54b1144c283f4b1ed593",
+      "status": "accepted",
+      "error": null
+    }
+  },
+  "publisher": {
+    "status": "passed",
+    "published_acknowledged": 459,
+    "resumed_from": 0,
+    "reconnects": 0,
+    "event_file_sha256": "887f44aa8426c30454245d58e36afbdae42a75e3d909eb0759ed3f17e1d825c0",
+    "broker": "127.0.0.1",
+    "port": 59840,
+    "topic": "comp5339/assignment2/acceptance/29a28d974bc54af180e80cfb0ffbbda6",
+    "tls": false,
+    "qos": 1,
+    "retain": false,
+    "interval_seconds": 0.11,
+    "started_at_utc": "2026-11-01T06:17:43.741873+00:00",
+    "all_events_acknowledged": true,
+    "minimum_send_gap_seconds": 0.11042720801196992,
+    "finished_at_utc": "2026-11-01T06:18:35.856009+00:00"
+  },
+  "dashboard_http_tested": true,
+  "browser_visual_tested": false,
+  "full_stream_replayed": false
+}

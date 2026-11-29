@@ -1,0 +1,2709 @@
+[
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.71,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "8c424518a47119292ec414953954f1452b6dd7a9b4d2333c1d012ca43ce276b3",
+    "sequence": 1
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.63,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "c25d55d93bf107bc8d43deb820c350ef8fb66f4b29f73ef834498e665266fe0c",
+    "sequence": 2
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.43,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "52f7666f67ecc6b938502a4286dbb03df33cf6e5206f1e489f6f819b6d57f245",
+    "sequence": 3
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_476649ed20a761ad2e60c6eb",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.7,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "edd1d41706f04a1ab63b191764fa827d6b7b0796631998afcbccaff3c7eae18f",
+    "sequence": 4
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.7,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "0d3a4eedea9ab914b70389d45c63202273cc777f41406b5a376637b28f45c985",
+    "sequence": 5
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.67,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "5afec5f6291bd9978b7e7d4860da2d414850c7769beb5cb41752ce32d5796661",
+    "sequence": 6
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.67,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "ef0d611a1f582ba09c577e7219f9cfd6dcc5420f36b3899830886c5f9c12ea21",
+    "sequence": 7
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.62,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "adfbc1689d2eb71ce033bcfc912bf990bfae9f217dd4cfe724c493431778add6",
+    "sequence": 8
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.66,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "49f63df6d587f8ce2ebed6bac43622551b69f0a79a4aa8b4e1f807aaab8cf299",
+    "sequence": 9
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.72,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "0a9aacd189823d208fc83a79b06a106006ca3173ae3201ada05385216df16ae9",
+    "sequence": 10
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.71,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "eb479544e46402f603927f217009386ae82361a52c3664b575f92dfcaeb285f5",
+    "sequence": 11
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.63,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "ef84ef79b782cb0f4ab12351dc7bf6a380d4bb1e204666010077bddd1b80cf21",
+    "sequence": 12
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.66,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "3009ddb537b03ae759805ca1417bfb462e1a52ef75b10457eac39177e609ab4b",
+    "sequence": 13
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_dc1a1e9c86c87ae3d6149487",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.74,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "180b59de199e46f2eec718ffd9cc83b7a087a7e03b140e3ac574a4d0f85a8bb7",
+    "sequence": 14
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.73,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "550cb7f8b3b99e80bcf87c690525e1410c680dada7928e8ce07f151b9cee3c33",
+    "sequence": 15
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-13T23:00:00+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.67,
+      "wholesale_per_kwh": 0.0359,
+      "currency": "AUD"
+    },
+    "event_id": "00a164868b1668fdabf1e19162717d5dc99950ad9a7c5c6b50a83571b64d9b41",
+    "sequence": 16
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:05:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-6-202609140905",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:05:00+00:00",
+    "payload": {
+      "vehicle_model": "Tesla Model Y",
+      "price_per_kwh": 0.66,
+      "currency": "AUD"
+    },
+    "event_id": "b98346b6f050c25ce40a6cb1a1588fa76fc798b1ce725cdb06ca016c2b373781",
+    "sequence": 17
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:10:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-6-202609140905",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:05:00+00:00",
+    "payload": {
+      "voltage_v": 345.8,
+      "current_a": 401.7,
+      "power_kw": 138.91,
+      "energy_kwh": 9.557,
+      "soc_pct": 39.7
+    },
+    "event_id": "acff2b00808b07be91e4d713c8efa568a048128db4079e2f4a9af0a7f189e794",
+    "sequence": 18
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:14:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "vehicle_model": "Tesla Model Y",
+      "price_per_kwh": 0.7,
+      "currency": "AUD"
+    },
+    "event_id": "e47cac2cc09da198e8945034ef91419902b7751b213aa219dd5b57c503b4e422",
+    "sequence": 19
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:15:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-6-202609140905",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:05:00+00:00",
+    "payload": {
+      "voltage_v": 358.2,
+      "current_a": 364.3,
+      "power_kw": 130.49,
+      "energy_kwh": 21.153,
+      "soc_pct": 55.2
+    },
+    "event_id": "efa55fd0cbfd94c81b6058cfb45148cbe83ea504e75534dad2f8e9eeaee34fab",
+    "sequence": 20
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:19:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 347.3,
+      "current_a": 125.2,
+      "power_kw": 43.48,
+      "energy_kwh": 2.922,
+      "soc_pct": 39.5
+    },
+    "event_id": "fc98c62389648f7b1e3c5a0176f3722075727262364bc66b6724935245e03b85",
+    "sequence": 21
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:20:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-6-202609140905",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:05:00+00:00",
+    "payload": {
+      "voltage_v": 368.4,
+      "current_a": 258.4,
+      "power_kw": 95.17,
+      "energy_kwh": 30.172,
+      "soc_pct": 67.2
+    },
+    "event_id": "786746f0d1478395507c82e6bf9ed728d5d2261774e9bf3f5b84c0845b77e536",
+    "sequence": 22
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:23:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": "st_4eecad6382b3682f6e3783ab-1-202609140923",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:23:00+00:00",
+    "payload": {
+      "vehicle_model": "Tesla Model 3",
+      "price_per_kwh": 0.67,
+      "currency": "AUD"
+    },
+    "event_id": "7883350b4a0a1c59bcf7d1602b10be7081b89531a1f23763fd1e779689ffbd72",
+    "sequence": 23
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:24:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 351.2,
+      "current_a": 122.6,
+      "power_kw": 43.04,
+      "energy_kwh": 6.586,
+      "soc_pct": 44.4
+    },
+    "event_id": "3476f58f272700674d7b167d29dd682a12d3ab2c473bcd11a75d130245fdef91",
+    "sequence": 24
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:24:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "vehicle_model": "BYD Atto 3",
+      "price_per_kwh": 0.67,
+      "currency": "AUD"
+    },
+    "event_id": "82628c7f516cf8a3301ab1275c8e9c882a6ec1650f9b2b1cd048dfbea4010ac4",
+    "sequence": 25
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:25:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-6-202609140905",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:05:00+00:00",
+    "payload": {
+      "voltage_v": 375.6,
+      "current_a": 172.2,
+      "power_kw": 64.66,
+      "energy_kwh": 36.487,
+      "soc_pct": 75.6
+    },
+    "event_id": "98bb3e52c4c070b37cf18e2b400da901a06c65701b464899683f0e980fb8f367",
+    "sequence": 26
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:28:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": "st_4eecad6382b3682f6e3783ab-1-202609140923",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:23:00+00:00",
+    "payload": {
+      "voltage_v": 346.1,
+      "current_a": 281.7,
+      "power_kw": 97.5,
+      "energy_kwh": 6.628,
+      "soc_pct": 39.7
+    },
+    "event_id": "61b9b84402e3e70a66433ad72dccc02f53b77681d607282fec4e39fdf687234d",
+    "sequence": 27
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:29:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 355.0,
+      "current_a": 124.8,
+      "power_kw": 44.32,
+      "energy_kwh": 10.214,
+      "soc_pct": 49.2
+    },
+    "event_id": "16e666f3f1f575448d9780749aa30a925ec39bc271bd98ae43de9c9b75a0b73d",
+    "sequence": 28
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:29:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "voltage_v": 384.2,
+      "current_a": 104.0,
+      "power_kw": 39.94,
+      "energy_kwh": 2.738,
+      "soc_pct": 37.7
+    },
+    "event_id": "be55ca6a82571fb68d1c0eab16373fd12ad6c14e07af4c8f361716b24b5f0963",
+    "sequence": 29
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:30:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-6-202609140905",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:05:00+00:00",
+    "payload": {
+      "voltage_v": 380.6,
+      "current_a": 120.6,
+      "power_kw": 45.89,
+      "energy_kwh": 40.953,
+      "soc_pct": 81.6
+    },
+    "event_id": "6255b1213f2bb7ebef6f2edfe220792328cf75bb9d345c745811b9a74895aa9e",
+    "sequence": 30
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:31:00+00:00",
+    "station_id": "st_476649ed20a761ad2e60c6eb",
+    "session_id": "st_476649ed20a761ad2e60c6eb-4-202609140931",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:31:00+00:00",
+    "payload": {
+      "vehicle_model": "Tesla Model 3",
+      "price_per_kwh": 0.7,
+      "currency": "AUD"
+    },
+    "event_id": "79eaaefad3371d7c5b4191eb98c36eef7cf22f1cb632de59238479c31a4cdb77",
+    "sequence": 31
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:33:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": "st_4eecad6382b3682f6e3783ab-1-202609140923",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:23:00+00:00",
+    "payload": {
+      "voltage_v": 356.8,
+      "current_a": 268.8,
+      "power_kw": 95.9,
+      "energy_kwh": 14.67,
+      "soc_pct": 53.1
+    },
+    "event_id": "b96e1d13088a87e4001be34fc4971c26aa394f5916f6000e6bd0f5cbf28244e9",
+    "sequence": 32
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:33:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "vehicle_model": "BYD Atto 3",
+      "price_per_kwh": 0.63,
+      "currency": "AUD"
+    },
+    "event_id": "4db9323e5c69b20665dd73aae3fb23e9329dfce20b9cdb3774d6c96a3a655f4c",
+    "sequence": 33
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:34:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 358.9,
+      "current_a": 125.1,
+      "power_kw": 44.91,
+      "energy_kwh": 13.908,
+      "soc_pct": 54.1
+    },
+    "event_id": "bc35fb8f02aef12bdc074547ac3dcd39a9b57ba96ae76eac79ef1f54666ab91f",
+    "sequence": 34
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:34:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "voltage_v": 389.1,
+      "current_a": 104.1,
+      "power_kw": 40.49,
+      "energy_kwh": 6.063,
+      "soc_pct": 43.2
+    },
+    "event_id": "34ab6c5e3ff5e1c033255ae2c8e49d049052966668fb73aadef3ef3712638baa",
+    "sequence": 35
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:36:00+00:00",
+    "station_id": "st_476649ed20a761ad2e60c6eb",
+    "session_id": "st_476649ed20a761ad2e60c6eb-4-202609140931",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:31:00+00:00",
+    "payload": {
+      "voltage_v": 352.1,
+      "current_a": 168.1,
+      "power_kw": 59.2,
+      "energy_kwh": 4.097,
+      "soc_pct": 46.2
+    },
+    "event_id": "4bf5e8e34ffef73805feb2fa0a8054bcb160d1d8057fb64e8e5df8114469dd48",
+    "sequence": 36
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:38:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": "st_4eecad6382b3682f6e3783ab-1-202609140923",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:23:00+00:00",
+    "payload": {
+      "voltage_v": 366.1,
+      "current_a": 194.8,
+      "power_kw": 71.33,
+      "energy_kwh": 21.335,
+      "soc_pct": 64.2
+    },
+    "event_id": "d6c5baa6193e283c905d249ba7e0953059279fe67ef6109404765467320bd29a",
+    "sequence": 37
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:38:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "voltage_v": 380.0,
+      "current_a": 153.8,
+      "power_kw": 58.44,
+      "energy_kwh": 4.058,
+      "soc_pct": 33.4
+    },
+    "event_id": "db09fea368187a43c098ef7c6ab071a67f2f82a1fed27c13de7749f322d09e87",
+    "sequence": 38
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:38:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-4-202609140938",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:38:00+00:00",
+    "payload": {
+      "vehicle_model": "MG4",
+      "price_per_kwh": 0.66,
+      "currency": "AUD"
+    },
+    "event_id": "c81fa029ef13f0de1d7f961487de932c004c89959dd0ab32a5ed27da91344a15",
+    "sequence": 39
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-13T23:38:33+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-6-202609140905",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:05:00+00:00",
+    "payload": {
+      "charge_minutes": 25.0,
+      "energy_kwh": 40.95,
+      "avg_kw": 98.3,
+      "peak_kw": 142.5,
+      "price_per_kwh": 0.66,
+      "cost_aud": 27.03,
+      "charge_end_time": "2026-09-13T23:30:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "ed067c649733b17dac8613e171b084f20b37a49649a083888c2b293a6333d330",
+    "sequence": 40
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:39:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 362.8,
+      "current_a": 123.2,
+      "power_kw": 44.7,
+      "energy_kwh": 17.65,
+      "soc_pct": 59.1
+    },
+    "event_id": "c9c48208c05460b9c0c46765046c6d70f3f4dc7aee74f237515e7bbc80253b0c",
+    "sequence": 41
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:39:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "voltage_v": 394.0,
+      "current_a": 102.1,
+      "power_kw": 40.21,
+      "energy_kwh": 9.408,
+      "soc_pct": 48.8
+    },
+    "event_id": "08ee519618fc1052f6a100cd57c34ad01258a8f0778233d73f48e41fe3f0af2a",
+    "sequence": 42
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:39:00+00:00",
+    "station_id": "st_dc1a1e9c86c87ae3d6149487",
+    "session_id": "st_dc1a1e9c86c87ae3d6149487-2-202609140939",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:39:00+00:00",
+    "payload": {
+      "vehicle_model": "Tesla Model Y",
+      "price_per_kwh": 0.74,
+      "currency": "AUD"
+    },
+    "event_id": "fa0c17f0ecd051ace37712e376c90efed5b988824d07de000e49441063526dff",
+    "sequence": 43
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:41:00+00:00",
+    "station_id": "st_476649ed20a761ad2e60c6eb",
+    "session_id": "st_476649ed20a761ad2e60c6eb-4-202609140931",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:31:00+00:00",
+    "payload": {
+      "voltage_v": 358.6,
+      "current_a": 164.4,
+      "power_kw": 58.96,
+      "energy_kwh": 9.03,
+      "soc_pct": 54.5
+    },
+    "event_id": "a2da68a3b64e1e2f17e6c247e273ce417a1c735160ffc3c49cc8f8e4f15978c1",
+    "sequence": 44
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:43:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": "st_4eecad6382b3682f6e3783ab-1-202609140923",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:23:00+00:00",
+    "payload": {
+      "voltage_v": 373.0,
+      "current_a": 139.4,
+      "power_kw": 51.99,
+      "energy_kwh": 26.273,
+      "soc_pct": 72.5
+    },
+    "event_id": "e4218bbff74176055dc438bc42143426b53a6570c06a1f77af9806cc039bc22c",
+    "sequence": 45
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:43:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "voltage_v": 387.2,
+      "current_a": 153.6,
+      "power_kw": 59.46,
+      "energy_kwh": 8.997,
+      "soc_pct": 41.6
+    },
+    "event_id": "5640c70a7f52dba98b792e1bc92535f5cb74063289e52b9b180e3a63972fdaf8",
+    "sequence": 46
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:43:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-4-202609140938",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:38:00+00:00",
+    "payload": {
+      "voltage_v": 378.1,
+      "current_a": 196.1,
+      "power_kw": 74.14,
+      "energy_kwh": 4.967,
+      "soc_pct": 31.6
+    },
+    "event_id": "3e137069cea4032a5a150a807e6b1a66df5699e772eb6b61e634d38044ae2c15",
+    "sequence": 47
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:44:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 366.8,
+      "current_a": 126.3,
+      "power_kw": 46.34,
+      "energy_kwh": 21.42,
+      "soc_pct": 64.1
+    },
+    "event_id": "d130287e9ba4f673e3979b179d0c54de5ada54a694fa5af60affdb322d6a1599",
+    "sequence": 48
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:44:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "voltage_v": 398.8,
+      "current_a": 91.9,
+      "power_kw": 36.65,
+      "energy_kwh": 12.628,
+      "soc_pct": 54.2
+    },
+    "event_id": "55693857d0bb5258f03c4f56144c5adc75d7e7216f36b5abf34c697fed409860",
+    "sequence": 49
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:44:00+00:00",
+    "station_id": "st_dc1a1e9c86c87ae3d6149487",
+    "session_id": "st_dc1a1e9c86c87ae3d6149487-2-202609140939",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:39:00+00:00",
+    "payload": {
+      "voltage_v": 351.6,
+      "current_a": 503.4,
+      "power_kw": 177.0,
+      "energy_kwh": 11.759,
+      "soc_pct": 47.9
+    },
+    "event_id": "2aee0a3bb332369127af059235303113e3595a03373fdc449b02dcdcf224b048",
+    "sequence": 50
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:46:00+00:00",
+    "station_id": "st_476649ed20a761ad2e60c6eb",
+    "session_id": "st_476649ed20a761ad2e60c6eb-4-202609140931",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:31:00+00:00",
+    "payload": {
+      "voltage_v": 365.1,
+      "current_a": 148.0,
+      "power_kw": 54.04,
+      "energy_kwh": 13.856,
+      "soc_pct": 62.5
+    },
+    "event_id": "1ab06b5cbb6937a4b20ba0b57c66f51f2d00dcaf41548f6343b6d19f4ca7a631",
+    "sequence": 51
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:48:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": "st_4eecad6382b3682f6e3783ab-1-202609140923",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:23:00+00:00",
+    "payload": {
+      "voltage_v": 378.1,
+      "current_a": 100.2,
+      "power_kw": 37.88,
+      "energy_kwh": 29.89,
+      "soc_pct": 78.5
+    },
+    "event_id": "71b97bdbe6f54c890916e50bf03a3f8feb7162b8b2366e70c02d2fc0310462de",
+    "sequence": 52
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:48:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "voltage_v": 394.4,
+      "current_a": 150.9,
+      "power_kw": 59.54,
+      "energy_kwh": 13.944,
+      "soc_pct": 49.9
+    },
+    "event_id": "0c561146ee2172d0a1d1342460e1913be7ee97359e7d3d6b519b9db6428c9d1d",
+    "sequence": 53
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:48:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-4-202609140938",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:38:00+00:00",
+    "payload": {
+      "voltage_v": 386.5,
+      "current_a": 191.2,
+      "power_kw": 73.88,
+      "energy_kwh": 11.087,
+      "soc_pct": 41.1
+    },
+    "event_id": "d02cab0e2db30ecea9ea31025209d91a1715353d6442eb92245d1fca0c8a2455",
+    "sequence": 54
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-13T23:48:00+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": "st_dd049c147e1c5b5ebc345c7f-2-202609140948",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:48:00+00:00",
+    "payload": {
+      "vehicle_model": "BYD Dolphin",
+      "price_per_kwh": 0.73,
+      "currency": "AUD"
+    },
+    "event_id": "17f65d5eaa459f8d59205fde09bb3518f3e237e4a5d2602372945ce0fd9fda0f",
+    "sequence": 55
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:49:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 370.8,
+      "current_a": 124.6,
+      "power_kw": 46.22,
+      "energy_kwh": 25.247,
+      "soc_pct": 69.2
+    },
+    "event_id": "b7cace309164eafbf8bdb3237bae6034eab1315cc76eae9c0138b927ed832a15",
+    "sequence": 56
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:49:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "voltage_v": 403.1,
+      "current_a": 82.3,
+      "power_kw": 33.18,
+      "energy_kwh": 15.497,
+      "soc_pct": 59.0
+    },
+    "event_id": "21733eff62caf7a257da0d6a513c48d304148e1e4c7ed3d1246b95ea47dc8f56",
+    "sequence": 57
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:49:00+00:00",
+    "station_id": "st_dc1a1e9c86c87ae3d6149487",
+    "session_id": "st_dc1a1e9c86c87ae3d6149487-2-202609140939",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:39:00+00:00",
+    "payload": {
+      "voltage_v": 366.1,
+      "current_a": 362.3,
+      "power_kw": 132.61,
+      "energy_kwh": 24.72,
+      "soc_pct": 65.2
+    },
+    "event_id": "93b0de4bd2c25c9533dead65360d20463280c1eff71615516cc052603f5cfa3e",
+    "sequence": 58
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-13T23:51:07+00:00",
+    "station_id": "st_476649ed20a761ad2e60c6eb",
+    "session_id": "st_476649ed20a761ad2e60c6eb-4-202609140931",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:31:00+00:00",
+    "payload": {
+      "charge_minutes": 19.0,
+      "energy_kwh": 17.15,
+      "avg_kw": 54.2,
+      "peak_kw": 61.2,
+      "price_per_kwh": 0.7,
+      "cost_aud": 12.01,
+      "charge_end_time": "2026-09-13T23:50:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "7bc753f34c691fa7a4427b2f56ec3788499b11996b40f2b9f0dbf4ba62a0e4da",
+    "sequence": 59
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:53:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "voltage_v": 401.4,
+      "current_a": 128.4,
+      "power_kw": 51.52,
+      "energy_kwh": 18.541,
+      "soc_pct": 57.5
+    },
+    "event_id": "7b7818f43316dd227329c57bd655edb519305c4a767a3cb2ec5cc23fd20b6322",
+    "sequence": 60
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:53:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-4-202609140938",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:38:00+00:00",
+    "payload": {
+      "voltage_v": 394.9,
+      "current_a": 186.9,
+      "power_kw": 73.79,
+      "energy_kwh": 17.194,
+      "soc_pct": 50.7
+    },
+    "event_id": "e62ed08d8ef1292935c6268adfea6bd7762d1c2dda1c9c283f09b975060646d5",
+    "sequence": 61
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:53:00+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": "st_dd049c147e1c5b5ebc345c7f-2-202609140948",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:48:00+00:00",
+    "payload": {
+      "voltage_v": 390.3,
+      "current_a": 98.6,
+      "power_kw": 38.5,
+      "energy_kwh": 2.674,
+      "soc_pct": 44.6
+    },
+    "event_id": "d4c32c714e37ed409a19f5f9376118da390792c84b1080eb9d4b0d8d7228b833",
+    "sequence": 62
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:54:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "voltage_v": 374.9,
+      "current_a": 121.3,
+      "power_kw": 45.48,
+      "energy_kwh": 29.074,
+      "soc_pct": 74.4
+    },
+    "event_id": "39e11c315c7a2160501d9016a163fe83a95134b615e4cf2736bc6ed553d81f59",
+    "sequence": 63
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:54:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "voltage_v": 406.9,
+      "current_a": 70.5,
+      "power_kw": 28.7,
+      "energy_kwh": 18.032,
+      "soc_pct": 63.2
+    },
+    "event_id": "849165c78de912d9d637d7bc10f4db45b1c41054bd5a9e60df31c33d872261ee",
+    "sequence": 64
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:54:00+00:00",
+    "station_id": "st_dc1a1e9c86c87ae3d6149487",
+    "session_id": "st_dc1a1e9c86c87ae3d6149487-2-202609140939",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:39:00+00:00",
+    "payload": {
+      "voltage_v": 375.8,
+      "current_a": 216.8,
+      "power_kw": 81.45,
+      "energy_kwh": 33.038,
+      "soc_pct": 76.2
+    },
+    "event_id": "9d2bb6a873bfae11e2b4130af2a67880e67cfdc8b8bdb40511e558e60b6815ef",
+    "sequence": 65
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-13T23:54:04+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": "st_4eecad6382b3682f6e3783ab-1-202609140923",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:23:00+00:00",
+    "payload": {
+      "charge_minutes": 29.0,
+      "energy_kwh": 32.07,
+      "avg_kw": 66.4,
+      "peak_kw": 98.7,
+      "price_per_kwh": 0.67,
+      "cost_aud": 21.49,
+      "charge_end_time": "2026-09-13T23:52:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "7c28753046e0e6d2214951fda2ae44ec27134f4c429b054cb20d78995ea159bb",
+    "sequence": 66
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:58:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "voltage_v": 407.2,
+      "current_a": 104.8,
+      "power_kw": 42.67,
+      "energy_kwh": 22.342,
+      "soc_pct": 63.9
+    },
+    "event_id": "762363bb44b058b7054793a5b5a52f685092005706056e6ae7dd1029a9aa745f",
+    "sequence": 67
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:58:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-4-202609140938",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:38:00+00:00",
+    "payload": {
+      "voltage_v": 402.8,
+      "current_a": 153.3,
+      "power_kw": 61.77,
+      "energy_kwh": 22.78,
+      "soc_pct": 59.4
+    },
+    "event_id": "b4e6127dc3d1a4fb16d097f94072d4d33ec0625ac4f0bd612812895c7002a5e5",
+    "sequence": 68
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:58:00+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": "st_dd049c147e1c5b5ebc345c7f-2-202609140948",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:48:00+00:00",
+    "payload": {
+      "voltage_v": 395.1,
+      "current_a": 96.7,
+      "power_kw": 38.22,
+      "energy_kwh": 5.925,
+      "soc_pct": 50.0
+    },
+    "event_id": "31e6d24ebc7132a6cddd1f5350eb521db83c26f0f9f638ab0733f04433aac2fe",
+    "sequence": 69
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-13T23:59:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "voltage_v": 410.3,
+      "current_a": 63.4,
+      "power_kw": 26.01,
+      "energy_kwh": 20.278,
+      "soc_pct": 66.9
+    },
+    "event_id": "1d2af136ad0af47a87a278ba28a991118b588521fc278746e56b1933aa57a528",
+    "sequence": 70
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.72,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "c4ecc02b5eb61fb4d911f30f5671fc500e3980eb03d4eeb0d41607b69a12c574",
+    "sequence": 71
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.64,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "08a08e7203cbc016e6123efd385236b3b24f6820350edcce4b1c6a0237d06de4",
+    "sequence": 72
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.44,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "e197f526669d894112185dbd1a5ff9183dd7519b11ec148e68fc6e026f1b7bcc",
+    "sequence": 73
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_476649ed20a761ad2e60c6eb",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.71,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "3c610ee0b697f614dd066b83b5d7c76b9da353f43181f47bb416c23660210794",
+    "sequence": 74
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.71,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "62c04a6be461167afe1620cacf0bb00f9dc54cc882f3f2ee8ada4160d20f12b0",
+    "sequence": 75
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_4eecad6382b3682f6e3783ab",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.68,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "77633d9714a2401f39b88d22d696e68560f5eed5f27e9e9c7b1aad5225ee82fc",
+    "sequence": 76
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.68,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "8e3f55238a001cbd78d1bf9dbb0d13ab4cd1a02b01f3f4f17ad5d25339665e08",
+    "sequence": 77
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.63,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "77cb10fd0a30b89cc355aa939f135309f6974566c83e5f403e2b2b2cc2eb5969",
+    "sequence": 78
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.67,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "9de323b1b3b7bf424445779fb4a792de841029c9ab0bd73db00a3beae803de11",
+    "sequence": 79
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.73,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "6e925225be731f9aa6efad874f88e24035e5c8c99e0c1f7b1d274514d3a870f7",
+    "sequence": 80
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.72,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "ac14e541aa5ffefb2556ae40750fb11aa4e5632da5bc1498f7327b0620f3085e",
+    "sequence": 81
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.64,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "359c3c1cf864254fe5ff967392056380f48600c0e7d7aa7d76f967f16bf287d3",
+    "sequence": 82
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.67,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "592b3d02e270b8bad4a516727db9aa7b9fb93a798c769f2c6fb5da45f31d8a3d",
+    "sequence": 83
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_dc1a1e9c86c87ae3d6149487",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.75,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "74bc51983915bfecec9d889f8ad53484b0f63e70339cb5788e3fc94b21c6249c",
+    "sequence": 84
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.74,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "ffd9609618b5411004030b30ac553f7c08b898031ae0c858b4e7b866615edf57",
+    "sequence": 85
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "price_update",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": null,
+    "connector_id": null,
+    "session_start_time": null,
+    "payload": {
+      "price_per_kwh": 0.68,
+      "wholesale_per_kwh": 0.043,
+      "currency": "AUD"
+    },
+    "event_id": "4b779f31b1e43d10a6e6d6f9ff12b76b74f43f67e3ac294bb2afa5df870b50a1",
+    "sequence": 86
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T00:00:00+00:00",
+    "station_id": "st_dc1a1e9c86c87ae3d6149487",
+    "session_id": "st_dc1a1e9c86c87ae3d6149487-2-202609140939",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:39:00+00:00",
+    "payload": {
+      "charge_minutes": 19.0,
+      "energy_kwh": 37.45,
+      "avg_kw": 118.3,
+      "peak_kw": 177.0,
+      "price_per_kwh": 0.74,
+      "cost_aud": 27.71,
+      "charge_end_time": "2026-09-13T23:58:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "1d4910a2b02781b7c2deddc80ed118f8df324dadd6e808100177bc92f3d6364b",
+    "sequence": 87
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T00:00:38+00:00",
+    "station_id": "st_4ce3915c462a1b2a0ccb4ee0",
+    "session_id": "st_4ce3915c462a1b2a0ccb4ee0-3-202609140914",
+    "connector_id": 3,
+    "session_start_time": "2026-09-13T23:14:00+00:00",
+    "payload": {
+      "charge_minutes": 44.0,
+      "energy_kwh": 32.17,
+      "avg_kw": 43.9,
+      "peak_kw": 47.3,
+      "price_per_kwh": 0.7,
+      "cost_aud": 22.52,
+      "charge_end_time": "2026-09-13T23:58:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "818a1d733338acc8b794c08c122febfe0a747328ef3875f930145ad2f60c6e0d",
+    "sequence": 88
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:03:00+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "voltage_v": 412.0,
+      "current_a": 84.5,
+      "power_kw": 34.82,
+      "energy_kwh": 25.501,
+      "soc_pct": 69.1
+    },
+    "event_id": "8a3ed8f39f033a47e3015f4a2944442ac852749f067b71be6e41a0055a631456",
+    "sequence": 89
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:03:00+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-4-202609140938",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:38:00+00:00",
+    "payload": {
+      "voltage_v": 409.3,
+      "current_a": 119.1,
+      "power_kw": 48.75,
+      "energy_kwh": 27.228,
+      "soc_pct": 66.3
+    },
+    "event_id": "78f67c6c30ec528ae76603cdf7179dc35b8f896c94307b405446923eb920569d",
+    "sequence": 90
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:03:00+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": "st_dd049c147e1c5b5ebc345c7f-2-202609140948",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:48:00+00:00",
+    "payload": {
+      "voltage_v": 399.7,
+      "current_a": 90.8,
+      "power_kw": 36.28,
+      "energy_kwh": 9.059,
+      "soc_pct": 55.3
+    },
+    "event_id": "6661380895126ae308b202fbfa69b832cb18228f6f7bf2edf8740ce102a771f5",
+    "sequence": 91
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T00:03:31+00:00",
+    "station_id": "st_67f75f4498b48d291df58b17",
+    "session_id": "st_67f75f4498b48d291df58b17-1-202609140924",
+    "connector_id": 1,
+    "session_start_time": "2026-09-13T23:24:00+00:00",
+    "payload": {
+      "charge_minutes": 36.0,
+      "energy_kwh": 20.7,
+      "avg_kw": 34.5,
+      "peak_kw": 40.7,
+      "price_per_kwh": 0.67,
+      "cost_aud": 13.87,
+      "charge_end_time": "2026-09-14T00:00:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "60f7bb44d48f69cc41c761750587c1c75a1f23b6241b9a029b4ddc960c0225f2",
+    "sequence": 92
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T00:06:43+00:00",
+    "station_id": "st_dac961f4d34457810cc211b5",
+    "session_id": "st_dac961f4d34457810cc211b5-4-202609140938",
+    "connector_id": 4,
+    "session_start_time": "2026-09-13T23:38:00+00:00",
+    "payload": {
+      "charge_minutes": 28.0,
+      "energy_kwh": 29.47,
+      "avg_kw": 63.1,
+      "peak_kw": 74.7,
+      "price_per_kwh": 0.66,
+      "cost_aud": 19.45,
+      "charge_end_time": "2026-09-14T00:06:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "8608de2cdad7e23a6a7f0368d05e99b1fa2cb99ea550a26a6bfe03d30fabe7f7",
+    "sequence": 93
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:08:00+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": "st_dd049c147e1c5b5ebc345c7f-2-202609140948",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:48:00+00:00",
+    "payload": {
+      "voltage_v": 403.9,
+      "current_a": 77.8,
+      "power_kw": 31.44,
+      "energy_kwh": 11.823,
+      "soc_pct": 59.9
+    },
+    "event_id": "97fc35381e5e888f0e93607d6e1bfbef4f1a6f49a8c25b4355b523e37d9b930e",
+    "sequence": 94
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T00:08:53+00:00",
+    "station_id": "st_d01e0f1157d53707389bf5b8",
+    "session_id": "st_d01e0f1157d53707389bf5b8-6-202609140933",
+    "connector_id": 6,
+    "session_start_time": "2026-09-13T23:33:00+00:00",
+    "payload": {
+      "charge_minutes": 33.0,
+      "energy_kwh": 27.15,
+      "avg_kw": 49.4,
+      "peak_kw": 60.3,
+      "price_per_kwh": 0.63,
+      "cost_aud": 17.11,
+      "charge_end_time": "2026-09-14T00:06:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "921608b3195dbcb6c45249e2aff2c2cb7951fe88ee8825c5b2050885916eebda",
+    "sequence": 95
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T00:10:55+00:00",
+    "station_id": "st_dd049c147e1c5b5ebc345c7f",
+    "session_id": "st_dd049c147e1c5b5ebc345c7f-2-202609140948",
+    "connector_id": 2,
+    "session_start_time": "2026-09-13T23:48:00+00:00",
+    "payload": {
+      "charge_minutes": 20.0,
+      "energy_kwh": 11.82,
+      "avg_kw": 35.5,
+      "peak_kw": 39.7,
+      "price_per_kwh": 0.73,
+      "cost_aud": 8.63,
+      "charge_end_time": "2026-09-14T00:08:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "b182b1872e3b994681dae3d56ba28a9eb4b418fbd79ba771e62984d7e3359f09",
+    "sequence": 96
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T00:41:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "vehicle_model": "MG4",
+      "price_per_kwh": 0.44,
+      "currency": "AUD"
+    },
+    "event_id": "559e91d202a1525b80f88ec52fb15de69d3cc280ae95b425720ea0a0ee7fa569",
+    "sequence": 97
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T00:44:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "vehicle_model": "Nissan Leaf",
+      "price_per_kwh": 0.72,
+      "currency": "AUD"
+    },
+    "event_id": "626bcc7576ffb37b53b733caec7229e0015d8715b0293df1c64b82a36a2e72e0",
+    "sequence": 98
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:46:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 383.5,
+      "current_a": 110.6,
+      "power_kw": 42.41,
+      "energy_kwh": 2.9,
+      "soc_pct": 36.9
+    },
+    "event_id": "8aa251673cfbfa4c298601504143607903e9dc8e0127d63c4f46cf675e44f823",
+    "sequence": 99
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:49:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "voltage_v": 337.2,
+      "current_a": 87.1,
+      "power_kw": 29.38,
+      "energy_kwh": 2.02,
+      "soc_pct": 27.0
+    },
+    "event_id": "4cf239474731dbd98339fcf940c055fbb218ba62719577f21bc02c8b2d8cb6ec",
+    "sequence": 100
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:51:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 388.3,
+      "current_a": 108.9,
+      "power_kw": 42.29,
+      "energy_kwh": 6.371,
+      "soc_pct": 42.3
+    },
+    "event_id": "512dcab058ccf345928e11aa67c086cf3889e5609cd4044e84b6c5b4521c35ab",
+    "sequence": 101
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:54:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "voltage_v": 342.1,
+      "current_a": 85.2,
+      "power_kw": 29.15,
+      "energy_kwh": 4.475,
+      "soc_pct": 33.1
+    },
+    "event_id": "b6c7ad781cff1367bda4c8894be3acd936f38133c246b37c5aed4de22f330e6d",
+    "sequence": 102
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:56:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 393.1,
+      "current_a": 103.7,
+      "power_kw": 40.76,
+      "energy_kwh": 9.827,
+      "soc_pct": 47.7
+    },
+    "event_id": "88272005fe6a83010459be6ccde8877294ffe4891543254730a1b247b94a5762",
+    "sequence": 103
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T00:59:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "voltage_v": 346.9,
+      "current_a": 87.7,
+      "power_kw": 30.43,
+      "energy_kwh": 6.954,
+      "soc_pct": 39.3
+    },
+    "event_id": "dc5224a173fdda3deff93700541686c188c90b5e039a842f4a099b451e6b883b",
+    "sequence": 104
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T00:59:00+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": "st_e7a774fa72b618a77d8357b1-3-202609141059",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T00:59:00+00:00",
+    "payload": {
+      "vehicle_model": "BYD Seal",
+      "price_per_kwh": 0.68,
+      "currency": "AUD"
+    },
+    "event_id": "c193b9730e29f75ad985ef184dfead294984d085adf793203cc61f104b18111d",
+    "sequence": 105
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:01:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 397.8,
+      "current_a": 105.4,
+      "power_kw": 41.93,
+      "energy_kwh": 13.31,
+      "soc_pct": 53.2
+    },
+    "event_id": "ddd4a335af707d2e0f678b39ba022ef5b0bbc6be748a009a1c922674b6ebe8f0",
+    "sequence": 106
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T01:02:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": "st_b55fb86f5b78a6fb00936df0-1-202609141102",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:02:00+00:00",
+    "payload": {
+      "vehicle_model": "BYD Atto 3",
+      "price_per_kwh": 0.73,
+      "currency": "AUD"
+    },
+    "event_id": "047ad1cf18af9465d5ccd5c0c5d59ef9f9a0c9a84ed5980ba55f65a7303341c9",
+    "sequence": 107
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:04:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "voltage_v": 351.8,
+      "current_a": 83.2,
+      "power_kw": 29.28,
+      "energy_kwh": 9.41,
+      "soc_pct": 45.4
+    },
+    "event_id": "6076bdfc8e03783a4f0be5dfa804ed5bd4b586f95aadd59bb3d9dd54cf8452be",
+    "sequence": 108
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:04:00+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": "st_e7a774fa72b618a77d8357b1-3-202609141059",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T00:59:00+00:00",
+    "payload": {
+      "voltage_v": 404.3,
+      "current_a": 209.0,
+      "power_kw": 84.5,
+      "energy_kwh": 6.278,
+      "soc_pct": 61.2
+    },
+    "event_id": "649f7e4fc63f8233894f0341aa0a0cc14e894b24d7dc90bf1760eba4cca4c3f9",
+    "sequence": 109
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:06:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 402.6,
+      "current_a": 101.6,
+      "power_kw": 40.89,
+      "energy_kwh": 16.739,
+      "soc_pct": 58.5
+    },
+    "event_id": "5f1a83f81f4e57802ab227fd249be49c64fd17aa0b0bc6e435217c23c82ffd85",
+    "sequence": 110
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:07:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": "st_b55fb86f5b78a6fb00936df0-1-202609141102",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:02:00+00:00",
+    "payload": {
+      "voltage_v": 390.5,
+      "current_a": 122.9,
+      "power_kw": 48.0,
+      "energy_kwh": 3.31,
+      "soc_pct": 45.1
+    },
+    "event_id": "91ae2919711ff47324f18d5ac7ccc7c9eb32dc2caca82a9f46923d6e1175261c",
+    "sequence": 111
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:09:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "voltage_v": 356.7,
+      "current_a": 82.9,
+      "power_kw": 29.56,
+      "energy_kwh": 11.859,
+      "soc_pct": 51.6
+    },
+    "event_id": "d8feb378a32a4343d4b09a3590ccbbb76eabd8bc919c29877afe130c808450f2",
+    "sequence": 112
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:09:00+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": "st_e7a774fa72b618a77d8357b1-3-202609141059",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T00:59:00+00:00",
+    "payload": {
+      "voltage_v": 411.3,
+      "current_a": 160.3,
+      "power_kw": 65.94,
+      "energy_kwh": 12.429,
+      "soc_pct": 68.7
+    },
+    "event_id": "7f84128435319fa083de9bcbd0c63f7d23480634e40dc6ec3e5b7720e42903a6",
+    "sequence": 113
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:11:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 407.4,
+      "current_a": 102.4,
+      "power_kw": 41.71,
+      "energy_kwh": 20.245,
+      "soc_pct": 64.0
+    },
+    "event_id": "e9ac1441ba76ea60d2d66a96741eef5bf7a2303b63926501de9c93e3008c4f17",
+    "sequence": 114
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:12:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": "st_b55fb86f5b78a6fb00936df0-1-202609141102",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:02:00+00:00",
+    "payload": {
+      "voltage_v": 396.5,
+      "current_a": 124.5,
+      "power_kw": 49.37,
+      "energy_kwh": 7.408,
+      "soc_pct": 51.9
+    },
+    "event_id": "21d0eefac379ca97105dd5979b4e51a8bf63713df6d7a71dd5fc91d8fd20e5fb",
+    "sequence": 115
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:14:00+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "voltage_v": 361.3,
+      "current_a": 72.2,
+      "power_kw": 26.07,
+      "energy_kwh": 14.125,
+      "soc_pct": 57.2
+    },
+    "event_id": "ef191d95f3af0544593da6d0ef116448ce4b065a7bc73bd7191c1bbc2b8964bd",
+    "sequence": 116
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:14:00+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": "st_e7a774fa72b618a77d8357b1-3-202609141059",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T00:59:00+00:00",
+    "payload": {
+      "voltage_v": 416.7,
+      "current_a": 127.3,
+      "power_kw": 53.04,
+      "energy_kwh": 17.27,
+      "soc_pct": 74.6
+    },
+    "event_id": "43493574268fbb2b5f9e9342d58bc9397fc8211bd30e07d45d699b2b18cda9de",
+    "sequence": 117
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:16:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 412.1,
+      "current_a": 101.1,
+      "power_kw": 41.66,
+      "energy_kwh": 23.706,
+      "soc_pct": 69.4
+    },
+    "event_id": "d4430f4d81dd7d9d52a418cdd1657e91cca88769fb2cf3e9d7c299085999913c",
+    "sequence": 118
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:17:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": "st_b55fb86f5b78a6fb00936df0-1-202609141102",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:02:00+00:00",
+    "payload": {
+      "voltage_v": 402.5,
+      "current_a": 121.1,
+      "power_kw": 48.74,
+      "energy_kwh": 11.507,
+      "soc_pct": 58.7
+    },
+    "event_id": "b13dde546683a567ebfae6f3c4f6f1d7bdbe8f5614043fee13680d93e2ae560c",
+    "sequence": 119
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:19:00+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": "st_e7a774fa72b618a77d8357b1-3-202609141059",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T00:59:00+00:00",
+    "payload": {
+      "voltage_v": 421.0,
+      "current_a": 97.3,
+      "power_kw": 40.95,
+      "energy_kwh": 21.027,
+      "soc_pct": 79.2
+    },
+    "event_id": "d5e010f0d698d99266598aa7c250edf2a1c7f901fbeccc3babe859907207c873",
+    "sequence": 120
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T01:19:10+00:00",
+    "station_id": "st_c81fbf95da9b035cb11ffb42",
+    "session_id": "st_c81fbf95da9b035cb11ffb42-6-202609141044",
+    "connector_id": 6,
+    "session_start_time": "2026-09-14T00:44:00+00:00",
+    "payload": {
+      "charge_minutes": 34.0,
+      "energy_kwh": 15.73,
+      "avg_kw": 27.8,
+      "peak_kw": 30.4,
+      "price_per_kwh": 0.72,
+      "cost_aud": 11.32,
+      "charge_end_time": "2026-09-14T01:18:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "bebf11d5fbaa487a160ef82731cdea8285ae7858c1c1361a234cb719b211906a",
+    "sequence": 121
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:21:00+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "voltage_v": 416.9,
+      "current_a": 100.5,
+      "power_kw": 41.88,
+      "energy_kwh": 27.189,
+      "soc_pct": 74.9
+    },
+    "event_id": "eaeffab64bebee51ba3f8a82350fbfdc078341785685df7be675cfa26676aa15",
+    "sequence": 122
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:22:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": "st_b55fb86f5b78a6fb00936df0-1-202609141102",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:02:00+00:00",
+    "payload": {
+      "voltage_v": 408.5,
+      "current_a": 115.1,
+      "power_kw": 47.03,
+      "energy_kwh": 15.591,
+      "soc_pct": 65.5
+    },
+    "event_id": "94cacaf97fd5d3f2ae4f44f0669f681a89fddabe18caec22c7da24c8c85872e4",
+    "sequence": 123
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T01:22:09+00:00",
+    "station_id": "st_e7a774fa72b618a77d8357b1",
+    "session_id": "st_e7a774fa72b618a77d8357b1-3-202609141059",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T00:59:00+00:00",
+    "payload": {
+      "charge_minutes": 23.0,
+      "energy_kwh": 22.87,
+      "avg_kw": 59.7,
+      "peak_kw": 92.8,
+      "price_per_kwh": 0.68,
+      "cost_aud": 15.55,
+      "charge_end_time": "2026-09-14T01:22:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "20b60c3016cdb71013b1b8f2daef883da64a76ad2cb4571f37b7f8bd8c9aa8ff",
+    "sequence": 124
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T01:27:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": "st_81b1d64e00fd7a110626c35e-1-202609141127",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:27:00+00:00",
+    "payload": {
+      "vehicle_model": "BYD Atto 3",
+      "price_per_kwh": 0.63,
+      "currency": "AUD"
+    },
+    "event_id": "a55e0a7fcd31eccccad847d4471699662066d44783ef2c463c0bbc5565c05ef8",
+    "sequence": 125
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:27:00+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": "st_b55fb86f5b78a6fb00936df0-1-202609141102",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:02:00+00:00",
+    "payload": {
+      "voltage_v": 413.8,
+      "current_a": 89.0,
+      "power_kw": 36.81,
+      "energy_kwh": 19.006,
+      "soc_pct": 71.2
+    },
+    "event_id": "77cddb72098ab2bca4d881aaf63783718c532b9716f08a21f9f42631715d7f7f",
+    "sequence": 126
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T01:28:12+00:00",
+    "station_id": "st_2d55a8fb288d798281d51974",
+    "session_id": "st_2d55a8fb288d798281d51974-1-202609141041",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T00:41:00+00:00",
+    "payload": {
+      "charge_minutes": 41.0,
+      "energy_kwh": 27.9,
+      "avg_kw": 40.8,
+      "peak_kw": 42.8,
+      "price_per_kwh": 0.44,
+      "cost_aud": 12.28,
+      "charge_end_time": "2026-09-14T01:22:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "fcd34c30d4d9bf42fd51e029d3b9a8e79e9bfbfd27d308ddc57bf7a0353aa4cd",
+    "sequence": 127
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T01:29:00+00:00",
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "session_id": "st_15a951b56907c444a6f8b8c0-3-202609141129",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T01:29:00+00:00",
+    "payload": {
+      "vehicle_model": "Tesla Model Y",
+      "price_per_kwh": 0.64,
+      "currency": "AUD"
+    },
+    "event_id": "4e861021ab7aaf92ed3a38ea5f7b2c08ac2757a1ed143647a84b796995bb7f2f",
+    "sequence": 128
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:32:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": "st_81b1d64e00fd7a110626c35e-1-202609141127",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:27:00+00:00",
+    "payload": {
+      "voltage_v": 375.6,
+      "current_a": 127.5,
+      "power_kw": 47.88,
+      "energy_kwh": 3.194,
+      "soc_pct": 28.1
+    },
+    "event_id": "ab5c2f7a3045e402f6c7d4565311b00e53b03da97610b9994777655bdbf2e029",
+    "sequence": 129
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T01:34:00+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": "st_0d86168e5adef4f1fd5cf564-4-202609141134",
+    "connector_id": 4,
+    "session_start_time": "2026-09-14T01:34:00+00:00",
+    "payload": {
+      "vehicle_model": "Hyundai Ioniq 5",
+      "price_per_kwh": 0.72,
+      "currency": "AUD"
+    },
+    "event_id": "df772314d6bbdce06d633ab370d4d6680272dc0e33fde7b0afbcd7db546998b3",
+    "sequence": 130
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:34:00+00:00",
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "session_id": "st_15a951b56907c444a6f8b8c0-3-202609141129",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T01:29:00+00:00",
+    "payload": {
+      "voltage_v": 342.8,
+      "current_a": 371.6,
+      "power_kw": 127.36,
+      "energy_kwh": 8.703,
+      "soc_pct": 35.6
+    },
+    "event_id": "267009726e63f3f24a208ff73598b55e59fb594daabc9aaf830f5a1c28a68592",
+    "sequence": 131
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T01:34:20+00:00",
+    "station_id": "st_b55fb86f5b78a6fb00936df0",
+    "session_id": "st_b55fb86f5b78a6fb00936df0-1-202609141102",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:02:00+00:00",
+    "payload": {
+      "charge_minutes": 28.0,
+      "energy_kwh": 20.73,
+      "avg_kw": 44.4,
+      "peak_kw": 50.8,
+      "price_per_kwh": 0.73,
+      "cost_aud": 15.13,
+      "charge_end_time": "2026-09-14T01:30:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "f2bcd3e4030ee95148cca0a8fff7b942bf76fa553710eb90243556835cf7e002",
+    "sequence": 132
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:37:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": "st_81b1d64e00fd7a110626c35e-1-202609141127",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:27:00+00:00",
+    "payload": {
+      "voltage_v": 381.3,
+      "current_a": 123.6,
+      "power_kw": 47.13,
+      "energy_kwh": 7.081,
+      "soc_pct": 34.6
+    },
+    "event_id": "d3572fce84a9449c422d4117c0bd693a1a531e873086998d8e8a11be206fb437",
+    "sequence": 133
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:39:00+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": "st_0d86168e5adef4f1fd5cf564-4-202609141134",
+    "connector_id": 4,
+    "session_start_time": "2026-09-14T01:34:00+00:00",
+    "payload": {
+      "voltage_v": 668.6,
+      "current_a": 260.3,
+      "power_kw": 174.02,
+      "energy_kwh": 11.823,
+      "soc_pct": 37.9
+    },
+    "event_id": "68f9beaba24ea0dc5e3a900abd1fdc41673f4d8145214246d66dce11db4eadf3",
+    "sequence": 134
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:39:00+00:00",
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "session_id": "st_15a951b56907c444a6f8b8c0-3-202609141129",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T01:29:00+00:00",
+    "payload": {
+      "voltage_v": 354.2,
+      "current_a": 377.1,
+      "power_kw": 133.57,
+      "energy_kwh": 19.602,
+      "soc_pct": 50.2
+    },
+    "event_id": "0bf4bf49debc4ac14fdcbe1bb5b10d05d4396dd76e8d59a18ea14d1a531bdde0",
+    "sequence": 135
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:42:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": "st_81b1d64e00fd7a110626c35e-1-202609141127",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:27:00+00:00",
+    "payload": {
+      "voltage_v": 387.1,
+      "current_a": 122.0,
+      "power_kw": 47.22,
+      "energy_kwh": 11.063,
+      "soc_pct": 41.3
+    },
+    "event_id": "81bd7e728a482c68b3c20c31a33194508b909dde4f525b795ff8dfec95a0f4a0",
+    "sequence": 136
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:44:00+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": "st_0d86168e5adef4f1fd5cf564-4-202609141134",
+    "connector_id": 4,
+    "session_start_time": "2026-09-14T01:34:00+00:00",
+    "payload": {
+      "voltage_v": 697.7,
+      "current_a": 236.5,
+      "power_kw": 165.03,
+      "energy_kwh": 26.213,
+      "soc_pct": 56.6
+    },
+    "event_id": "73349418b048da338e5fae7228dfaf52426bb418b5fc5011e8ea41711eb3bc1b",
+    "sequence": 137
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:44:00+00:00",
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "session_id": "st_15a951b56907c444a6f8b8c0-3-202609141129",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T01:29:00+00:00",
+    "payload": {
+      "voltage_v": 365.1,
+      "current_a": 286.0,
+      "power_kw": 104.42,
+      "energy_kwh": 29.495,
+      "soc_pct": 63.4
+    },
+    "event_id": "ae4168d715a707cfdf2843f1ceb55bb21d0a4b9bc7094b5ca45ff992ee121e13",
+    "sequence": 138
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:47:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": "st_81b1d64e00fd7a110626c35e-1-202609141127",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:27:00+00:00",
+    "payload": {
+      "voltage_v": 393.0,
+      "current_a": 122.7,
+      "power_kw": 48.23,
+      "energy_kwh": 15.07,
+      "soc_pct": 47.9
+    },
+    "event_id": "2efddd6b0c8279d2faf5b8d22cbf1e737f974f10061b68a40737f22e75d463c0",
+    "sequence": 139
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T01:48:25+00:00",
+    "station_id": "st_15a951b56907c444a6f8b8c0",
+    "session_id": "st_15a951b56907c444a6f8b8c0-3-202609141129",
+    "connector_id": 3,
+    "session_start_time": "2026-09-14T01:29:00+00:00",
+    "payload": {
+      "charge_minutes": 16.0,
+      "energy_kwh": 31.12,
+      "avg_kw": 116.7,
+      "peak_kw": 133.6,
+      "price_per_kwh": 0.64,
+      "cost_aud": 19.92,
+      "charge_end_time": "2026-09-14T01:45:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "0277505ed7a681dd514909d369709d6e27e8a13d05580b8512b1be8f55b008ef",
+    "sequence": 140
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:49:00+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": "st_0d86168e5adef4f1fd5cf564-4-202609141134",
+    "connector_id": 4,
+    "session_start_time": "2026-09-14T01:34:00+00:00",
+    "payload": {
+      "voltage_v": 720.7,
+      "current_a": 149.4,
+      "power_kw": 107.67,
+      "energy_kwh": 36.765,
+      "soc_pct": 70.3
+    },
+    "event_id": "c16364f815fb8281e362da22f4fd961b272f2d44077012e05696b3564abff618",
+    "sequence": 141
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:52:00+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": "st_81b1d64e00fd7a110626c35e-1-202609141127",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:27:00+00:00",
+    "payload": {
+      "voltage_v": 398.9,
+      "current_a": 124.9,
+      "power_kw": 49.83,
+      "energy_kwh": 19.136,
+      "soc_pct": 54.7
+    },
+    "event_id": "c49a43ff89c5416cb0fa5f37eb1ea55a6239166621adc5b1d2634194492bf4eb",
+    "sequence": 142
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T01:54:00+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": "st_0d86168e5adef4f1fd5cf564-4-202609141134",
+    "connector_id": 4,
+    "session_start_time": "2026-09-14T01:34:00+00:00",
+    "payload": {
+      "voltage_v": 735.7,
+      "current_a": 92.9,
+      "power_kw": 68.36,
+      "energy_kwh": 43.593,
+      "soc_pct": 79.2
+    },
+    "event_id": "f01c14c95e2401a77ee1d3e5900c2bfc0139701000034d1b1ad515bdd4b6eee9",
+    "sequence": 143
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T01:55:17+00:00",
+    "station_id": "st_81b1d64e00fd7a110626c35e",
+    "session_id": "st_81b1d64e00fd7a110626c35e-1-202609141127",
+    "connector_id": 1,
+    "session_start_time": "2026-09-14T01:27:00+00:00",
+    "payload": {
+      "charge_minutes": 26.0,
+      "energy_kwh": 19.96,
+      "avg_kw": 46.1,
+      "peak_kw": 49.8,
+      "price_per_kwh": 0.63,
+      "cost_aud": 12.57,
+      "charge_end_time": "2026-09-14T01:53:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "4a9822566c4cb0644ed33a8faddff824c256a81d4dd4e33711a964c3cd888f88",
+    "sequence": 144
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_start",
+    "event_time": "2026-09-14T02:01:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "vehicle_model": "BYD Dolphin",
+      "price_per_kwh": 0.67,
+      "currency": "AUD"
+    },
+    "event_id": "2bd44d1286c1c8939b5f522a9c35b43ca71f4f324d023c1f5ec5c69e3130a649",
+    "sequence": 145
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T02:06:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "voltage_v": 379.9,
+      "current_a": 104.9,
+      "power_kw": 39.86,
+      "energy_kwh": 2.757,
+      "soc_pct": 32.8
+    },
+    "event_id": "277caa429524e21d7f1ba2e43ddb2b00377f72693edf905c3689bbff388f31e5",
+    "sequence": 146
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T02:06:09+00:00",
+    "station_id": "st_0d86168e5adef4f1fd5cf564",
+    "session_id": "st_0d86168e5adef4f1fd5cf564-4-202609141134",
+    "connector_id": 4,
+    "session_start_time": "2026-09-14T01:34:00+00:00",
+    "payload": {
+      "charge_minutes": 21.0,
+      "energy_kwh": 44.64,
+      "avg_kw": 127.5,
+      "peak_kw": 178.1,
+      "price_per_kwh": 0.72,
+      "cost_aud": 32.14,
+      "charge_end_time": "2026-09-14T01:55:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "cb705dffc008a5c3dc97ee194164a64a925e8520076ed15149d6361e94b89a73",
+    "sequence": 147
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T02:11:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "voltage_v": 384.8,
+      "current_a": 105.0,
+      "power_kw": 40.43,
+      "energy_kwh": 6.12,
+      "soc_pct": 38.4
+    },
+    "event_id": "55078b4495bd40fba0e2995e4e69ffd28bfbe391260c9ebac07b39aa0be62e2b",
+    "sequence": 148
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T02:16:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "voltage_v": 389.8,
+      "current_a": 104.5,
+      "power_kw": 40.75,
+      "energy_kwh": 9.501,
+      "soc_pct": 44.1
+    },
+    "event_id": "5b162e17da7fc2e2c6f69174c78d5f3c6f879affdb42442e3c1ae21305e8d86c",
+    "sequence": 149
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T02:21:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "voltage_v": 394.8,
+      "current_a": 102.1,
+      "power_kw": 40.31,
+      "energy_kwh": 12.889,
+      "soc_pct": 49.7
+    },
+    "event_id": "6fdafaf11bcfb513425801d55153e5affbee592b98e1b8d9446b3e2d83d0c19c",
+    "sequence": 150
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T02:26:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "voltage_v": 399.5,
+      "current_a": 93.2,
+      "power_kw": 37.25,
+      "energy_kwh": 16.099,
+      "soc_pct": 55.1
+    },
+    "event_id": "c442b23f65de5204bfdf821d1672b8e6da7ecf6dabb39f288c05287ce7d7d73a",
+    "sequence": 151
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "meter",
+    "event_time": "2026-09-14T02:31:00+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "voltage_v": 403.8,
+      "current_a": 78.4,
+      "power_kw": 31.66,
+      "energy_kwh": 18.918,
+      "soc_pct": 59.8
+    },
+    "event_id": "a7a8c76899f84a737f596c7247a3a7306a61d6dde3ee3e61c9caad26fef9c32c",
+    "sequence": 152
+  },
+  {
+    "schema_version": "1.0",
+    "event_type": "session_end",
+    "event_time": "2026-09-14T02:41:40+00:00",
+    "station_id": "st_9765699f10d34cdbcef96629",
+    "session_id": "st_9765699f10d34cdbcef96629-2-202609141201",
+    "connector_id": 2,
+    "session_start_time": "2026-09-14T02:01:00+00:00",
+    "payload": {
+      "charge_minutes": 34.0,
+      "energy_kwh": 20.94,
+      "avg_kw": 37.0,
+      "peak_kw": 41.3,
+      "price_per_kwh": 0.67,
+      "cost_aud": 14.03,
+      "charge_end_time": "2026-09-14T02:35:00+00:00",
+      "currency": "AUD"
+    },
+    "event_id": "bc20b99bedf0376dc52d530959b2fad1fdaa14f0e6f6a37b2d7f0953bbbcfff8",
+    "sequence": 153
+  }
+]
